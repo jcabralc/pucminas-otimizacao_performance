@@ -1,0 +1,23 @@
+{
+  "onde": "máquina própria (confirme)",
+  "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+  "nucleos_logicos": 8,
+  "ram": "3.7 GB",
+  "l3": "8192K",
+  "simd": "SSE42 AVX F16C FMA3 AVX2 AVX512F",
+  "sistema": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "nucleos_fisicos": 4,
+  "freq_mhz": "1498",
+  "energia": "na bateria",
+  "cpu_ocupada_pct": 0.0,
+  "torch": "2.15.0+cpu",
+  "numpy": "2.5.4",
+  "numba": "não instalado",
+  "onnx": "1.23.2",
+  "onnxruntime": "1.31.1",
+  "psutil": "7.2.2",
+  "threads_torch": 4,
+  "threads_interop_torch": 4,
+  "threads_torch_configurado": 4
+}

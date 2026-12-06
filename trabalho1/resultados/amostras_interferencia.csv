@@ -1,0 +1,401 @@
+variante,i,latencia_ms
+nada (modelo em sequência),0,3.699706052429974
+nada (modelo em sequência),1,3.6315250326879323
+nada (modelo em sequência),2,3.9702440262772143
+nada (modelo em sequência),3,4.872335004620254
+nada (modelo em sequência),4,3.9755349862389266
+nada (modelo em sequência),5,3.844353021122515
+nada (modelo em sequência),6,4.357778991106898
+nada (modelo em sequência),7,5.244277999736369
+nada (modelo em sequência),8,3.9206930086947978
+nada (modelo em sequência),9,3.8592350319959223
+nada (modelo em sequência),10,4.796272027306259
+nada (modelo em sequência),11,4.6796019887551665
+nada (modelo em sequência),12,3.907333011738956
+nada (modelo em sequência),13,3.7636400084011257
+nada (modelo em sequência),14,5.165917973499745
+nada (modelo em sequência),15,4.028701048810035
+nada (modelo em sequência),16,3.881637006998062
+nada (modelo em sequência),17,3.8311329553835094
+nada (modelo em sequência),18,4.6184349921531975
+nada (modelo em sequência),19,4.661982005927712
+nada (modelo em sequência),20,3.76848696032539
+nada (modelo em sequência),21,3.586289007216692
+nada (modelo em sequência),22,3.5363949718885124
+nada (modelo em sequência),23,3.786757995840162
+nada (modelo em sequência),24,4.273547034244984
+nada (modelo em sequência),25,3.661872004158795
+nada (modelo em sequência),26,3.5568150342442095
+nada (modelo em sequência),27,3.698384971357882
+nada (modelo em sequência),28,3.820464015007019
+nada (modelo em sequência),29,3.705520008224994
+nada (modelo em sequência),30,3.5427610273472965
+nada (modelo em sequência),31,3.561121004167944
+nada (modelo em sequência),32,3.5664740134961903
+nada (modelo em sequência),33,3.8790670223534107
+nada (modelo em sequência),34,3.6668949760496616
+nada (modelo em sequência),35,3.523835970554501
+nada (modelo em sequência),36,4.07093099784106
+nada (modelo em sequência),37,4.529634024947882
+nada (modelo em sequência),38,3.833948983810842
+nada (modelo em sequência),39,3.6966429906897247
+nada (modelo em sequência),40,3.9481470012106
+nada (modelo em sequência),41,3.868939005769789
+nada (modelo em sequência),42,4.132929025217891
+nada (modelo em sequência),43,4.809983016457409
+nada (modelo em sequência),44,3.98909900104627
+nada (modelo em sequência),45,3.8846140378154814
+nada (modelo em sequência),46,4.170952015556395
+nada (modelo em sequência),47,4.838694992940873
+nada (modelo em sequência),48,4.001174005679786
+nada (modelo em sequência),49,3.946169978007674
+nada (modelo em sequência),50,4.152334004174918
+nada (modelo em sequência),51,4.957799974363297
+nada (modelo em sequência),52,3.9892959757708013
+nada (modelo em sequência),53,3.817146993242204
+nada (modelo em sequência),54,4.757122951559722
+nada (modelo em sequência),55,4.134124028496444
+nada (modelo em sequência),56,3.919171984307468
+nada (modelo em sequência),57,3.809079003985971
+nada (modelo em sequência),58,4.58528398303315
+nada (modelo em sequência),59,4.66526800300926
+nada (modelo em sequência),60,3.8301830063574016
+nada (modelo em sequência),61,3.7322950083762407
+nada (modelo em sequência),62,3.733026038389653
+nada (modelo em sequência),63,3.9081170107237995
+nada (modelo em sequência),64,4.428718995768577
+nada (modelo em sequência),65,3.9542150334455073
+nada (modelo em sequência),66,3.784200001973659
+nada (modelo em sequência),67,3.9123419555835426
+nada (modelo em sequência),68,4.196438007056713
+nada (modelo em sequência),69,3.8515269989147782
+nada (modelo em sequência),70,3.758594044484198
+nada (modelo em sequência),71,4.005827009677887
+nada (modelo em sequência),72,4.205172008369118
+nada (modelo em sequência),73,3.8549689925275743
+nada (modelo em sequência),74,3.813631017692387
+nada (modelo em sequência),75,3.8892150041647255
+nada (modelo em sequência),76,4.233154002577066
+nada (modelo em sequência),77,3.8915110053494573
+nada (modelo em sequência),78,3.7633359897881746
+nada (modelo em sequência),79,3.9978160057216883
+nada (modelo em sequência),80,3.59230802860111
+nada (modelo em sequência),81,3.6049310001544654
+nada (modelo em sequência),82,3.954036976210773
+nada (modelo em sequência),83,3.6487680044956505
+nada (modelo em sequência),84,3.5406849929131567
+nada (modelo em sequência),85,3.6196070141159
+nada (modelo em sequência),86,4.602950008120388
+nada (modelo em sequência),87,4.030956013593823
+nada (modelo em sequência),88,4.700057965237647
+nada (modelo em sequência),89,4.059066995978355
+nada (modelo em sequência),90,5.083281022962183
+nada (modelo em sequência),91,5.08451001951471
+nada (modelo em sequência),92,7.388631987851113
+nada (modelo em sequência),93,5.97015704261139
+nada (modelo em sequência),94,5.11084299068898
+nada (modelo em sequência),95,4.9492690013721585
+nada (modelo em sequência),96,4.902994027361274
+nada (modelo em sequência),97,4.709447966888547
+nada (modelo em sequência),98,4.992155008949339
+nada (modelo em sequência),99,4.7227159957401454
+time.sleep (CPU ociosa),0,4.261353984475136
+time.sleep (CPU ociosa),1,4.352190007921308
+time.sleep (CPU ociosa),2,3.86891100788489
+time.sleep (CPU ociosa),3,6.278896005824208
+time.sleep (CPU ociosa),4,3.888683975674212
+time.sleep (CPU ociosa),5,4.030090989544988
+time.sleep (CPU ociosa),6,4.218704998493195
+time.sleep (CPU ociosa),7,4.222886054776609
+time.sleep (CPU ociosa),8,4.035373975057155
+time.sleep (CPU ociosa),9,3.9741829968988895
+time.sleep (CPU ociosa),10,3.9577529532834888
+time.sleep (CPU ociosa),11,4.244647978339344
+time.sleep (CPU ociosa),12,4.346642002929002
+time.sleep (CPU ociosa),13,3.874466987326741
+time.sleep (CPU ociosa),14,4.063969012349844
+time.sleep (CPU ociosa),15,4.168473999015987
+time.sleep (CPU ociosa),16,3.9033190114423633
+time.sleep (CPU ociosa),17,4.354211036115885
+time.sleep (CPU ociosa),18,3.9515969692729414
+time.sleep (CPU ociosa),19,4.162413999438286
+time.sleep (CPU ociosa),20,4.078491998370737
+time.sleep (CPU ociosa),21,4.181015945505351
+time.sleep (CPU ociosa),22,4.187295970041305
+time.sleep (CPU ociosa),23,3.94775700988248
+time.sleep (CPU ociosa),24,3.982955007813871
+time.sleep (CPU ociosa),25,4.1710230289027095
+time.sleep (CPU ociosa),26,3.9603339973837137
+time.sleep (CPU ociosa),27,4.146432038396597
+time.sleep (CPU ociosa),28,3.9926599711179733
+time.sleep (CPU ociosa),29,4.120433994103223
+time.sleep (CPU ociosa),30,4.054043034557253
+time.sleep (CPU ociosa),31,4.07929701032117
+time.sleep (CPU ociosa),32,4.411639005411416
+time.sleep (CPU ociosa),33,4.176746995653957
+time.sleep (CPU ociosa),34,4.8099649720825255
+time.sleep (CPU ociosa),35,3.9444880094379187
+time.sleep (CPU ociosa),36,3.876923001371324
+time.sleep (CPU ociosa),37,4.1107849683612585
+time.sleep (CPU ociosa),38,4.138838965445757
+time.sleep (CPU ociosa),39,4.036906000692397
+time.sleep (CPU ociosa),40,5.033371038734913
+time.sleep (CPU ociosa),41,5.1514069782570004
+time.sleep (CPU ociosa),42,5.478679027874023
+time.sleep (CPU ociosa),43,3.9745689718984067
+time.sleep (CPU ociosa),44,5.811603041365743
+time.sleep (CPU ociosa),45,4.820346017368138
+time.sleep (CPU ociosa),46,4.94309701025486
+time.sleep (CPU ociosa),47,5.195965990424156
+time.sleep (CPU ociosa),48,4.6926760114729404
+time.sleep (CPU ociosa),49,5.569102999288589
+time.sleep (CPU ociosa),50,3.8654999807476997
+time.sleep (CPU ociosa),51,3.9505609893240035
+time.sleep (CPU ociosa),52,4.2303529917262495
+time.sleep (CPU ociosa),53,4.11388702923432
+time.sleep (CPU ociosa),54,3.7553379661403596
+time.sleep (CPU ociosa),55,4.110347013920546
+time.sleep (CPU ociosa),56,4.517763038165867
+time.sleep (CPU ociosa),57,3.94024804700166
+time.sleep (CPU ociosa),58,4.097658034879714
+time.sleep (CPU ociosa),59,3.6445260047912598
+time.sleep (CPU ociosa),60,3.8839229964651167
+time.sleep (CPU ociosa),61,4.1654499946162105
+time.sleep (CPU ociosa),62,5.2088850061409175
+time.sleep (CPU ociosa),63,4.30424400838092
+time.sleep (CPU ociosa),64,4.131584020797163
+time.sleep (CPU ociosa),65,4.345766035839915
+time.sleep (CPU ociosa),66,4.1601150296628475
+time.sleep (CPU ociosa),67,3.700191038660705
+time.sleep (CPU ociosa),68,4.466336977202445
+time.sleep (CPU ociosa),69,4.039411956910044
+time.sleep (CPU ociosa),70,4.164002952165902
+time.sleep (CPU ociosa),71,4.0691670146770775
+time.sleep (CPU ociosa),72,3.8431420107372105
+time.sleep (CPU ociosa),73,4.016446007881314
+time.sleep (CPU ociosa),74,3.7624139804393053
+time.sleep (CPU ociosa),75,4.099512996617705
+time.sleep (CPU ociosa),76,4.15434199385345
+time.sleep (CPU ociosa),77,4.2374939657747746
+time.sleep (CPU ociosa),78,4.041414009407163
+time.sleep (CPU ociosa),79,4.481393028981984
+time.sleep (CPU ociosa),80,4.023696994408965
+time.sleep (CPU ociosa),81,3.865251026581973
+time.sleep (CPU ociosa),82,4.542458977084607
+time.sleep (CPU ociosa),83,5.075123044662178
+time.sleep (CPU ociosa),84,4.586577008012682
+time.sleep (CPU ociosa),85,4.145706014242023
+time.sleep (CPU ociosa),86,3.976904961746186
+time.sleep (CPU ociosa),87,4.042778047733009
+time.sleep (CPU ociosa),88,4.39794798148796
+time.sleep (CPU ociosa),89,4.118815995752811
+time.sleep (CPU ociosa),90,4.109648987650871
+time.sleep (CPU ociosa),91,4.030184994917363
+time.sleep (CPU ociosa),92,3.7074819556437433
+time.sleep (CPU ociosa),93,3.772496012970805
+time.sleep (CPU ociosa),94,4.006953968200833
+time.sleep (CPU ociosa),95,4.099251003935933
+time.sleep (CPU ociosa),96,4.028633004054427
+time.sleep (CPU ociosa),97,4.135015013162047
+time.sleep (CPU ociosa),98,4.182917007710785
+time.sleep (CPU ociosa),99,3.747666021808982
+"laço Python ocupado, sem alocar",0,4.094418021850288
+"laço Python ocupado, sem alocar",1,4.25808597356081
+"laço Python ocupado, sem alocar",2,4.084513988345861
+"laço Python ocupado, sem alocar",3,4.119429970160127
+"laço Python ocupado, sem alocar",4,4.1844400111585855
+"laço Python ocupado, sem alocar",5,4.248979967087507
+"laço Python ocupado, sem alocar",6,4.549231030978262
+"laço Python ocupado, sem alocar",7,3.8255840190686285
+"laço Python ocupado, sem alocar",8,4.538527980912477
+"laço Python ocupado, sem alocar",9,4.099329991731793
+"laço Python ocupado, sem alocar",10,4.640485974960029
+"laço Python ocupado, sem alocar",11,3.888086008373648
+"laço Python ocupado, sem alocar",12,3.865777049213648
+"laço Python ocupado, sem alocar",13,4.162272030953318
+"laço Python ocupado, sem alocar",14,4.1916100308299065
+"laço Python ocupado, sem alocar",15,3.857563016936183
+"laço Python ocupado, sem alocar",16,3.821556980255991
+"laço Python ocupado, sem alocar",17,4.189172002952546
+"laço Python ocupado, sem alocar",18,4.1660089627839625
+"laço Python ocupado, sem alocar",19,4.30860003689304
+"laço Python ocupado, sem alocar",20,3.632072010077536
+"laço Python ocupado, sem alocar",21,4.308825999032706
+"laço Python ocupado, sem alocar",22,4.012238001450896
+"laço Python ocupado, sem alocar",23,4.5790140284225345
+"laço Python ocupado, sem alocar",24,5.082861986011267
+"laço Python ocupado, sem alocar",25,4.825790994800627
+"laço Python ocupado, sem alocar",26,4.8423599801026285
+"laço Python ocupado, sem alocar",27,4.712435009423643
+"laço Python ocupado, sem alocar",28,5.141674948390573
+"laço Python ocupado, sem alocar",29,5.128440971020609
+"laço Python ocupado, sem alocar",30,5.2915739943273365
+"laço Python ocupado, sem alocar",31,4.709994012955576
+"laço Python ocupado, sem alocar",32,5.00603299587965
+"laço Python ocupado, sem alocar",33,5.077223991975188
+"laço Python ocupado, sem alocar",34,4.759939969517291
+"laço Python ocupado, sem alocar",35,4.549649020191282
+"laço Python ocupado, sem alocar",36,4.729303007479757
+"laço Python ocupado, sem alocar",37,4.795090993866324
+"laço Python ocupado, sem alocar",38,4.6435759868472815
+"laço Python ocupado, sem alocar",39,4.409137996844947
+"laço Python ocupado, sem alocar",40,4.100397985894233
+"laço Python ocupado, sem alocar",41,3.6804009578190744
+"laço Python ocupado, sem alocar",42,3.7628610152751207
+"laço Python ocupado, sem alocar",43,3.9644890348426998
+"laço Python ocupado, sem alocar",44,3.9471850031986833
+"laço Python ocupado, sem alocar",45,4.414886003360152
+"laço Python ocupado, sem alocar",46,3.922553965821862
+"laço Python ocupado, sem alocar",47,4.420523997396231
+"laço Python ocupado, sem alocar",48,3.836168034467846
+"laço Python ocupado, sem alocar",49,4.500720009673387
+"laço Python ocupado, sem alocar",50,3.8711579982191324
+"laço Python ocupado, sem alocar",51,3.9928490296006203
+"laço Python ocupado, sem alocar",52,3.8350489921867847
+"laço Python ocupado, sem alocar",53,4.0141629870049655
+"laço Python ocupado, sem alocar",54,4.106393957044929
+"laço Python ocupado, sem alocar",55,4.298762010876089
+"laço Python ocupado, sem alocar",56,4.157290037255734
+"laço Python ocupado, sem alocar",57,4.211281018797308
+"laço Python ocupado, sem alocar",58,4.300536995287985
+"laço Python ocupado, sem alocar",59,4.189584986306727
+"laço Python ocupado, sem alocar",60,4.632743017282337
+"laço Python ocupado, sem alocar",61,4.4581390102393925
+"laço Python ocupado, sem alocar",62,4.624966997653246
+"laço Python ocupado, sem alocar",63,4.572889010887593
+"laço Python ocupado, sem alocar",64,4.2584550101310015
+"laço Python ocupado, sem alocar",65,4.155761969741434
+"laço Python ocupado, sem alocar",66,4.251977021340281
+"laço Python ocupado, sem alocar",67,4.238375986460596
+"laço Python ocupado, sem alocar",68,3.9787369896657765
+"laço Python ocupado, sem alocar",69,4.736521979793906
+"laço Python ocupado, sem alocar",70,4.465072008315474
+"laço Python ocupado, sem alocar",71,5.155887978617102
+"laço Python ocupado, sem alocar",72,4.594952974002808
+"laço Python ocupado, sem alocar",73,3.963282040785998
+"laço Python ocupado, sem alocar",74,4.028835974168032
+"laço Python ocupado, sem alocar",75,4.288765951059759
+"laço Python ocupado, sem alocar",76,4.123024991713464
+"laço Python ocupado, sem alocar",77,4.340841027442366
+"laço Python ocupado, sem alocar",78,4.243073984980583
+"laço Python ocupado, sem alocar",79,4.213041043840349
+"laço Python ocupado, sem alocar",80,4.423648992087692
+"laço Python ocupado, sem alocar",81,4.167150997091085
+"laço Python ocupado, sem alocar",82,3.958843997679651
+"laço Python ocupado, sem alocar",83,4.572609032038599
+"laço Python ocupado, sem alocar",84,3.91720695188269
+"laço Python ocupado, sem alocar",85,4.567583033349365
+"laço Python ocupado, sem alocar",86,3.8497259956784546
+"laço Python ocupado, sem alocar",87,4.554999002721161
+"laço Python ocupado, sem alocar",88,3.8801170303486288
+"laço Python ocupado, sem alocar",89,4.3681960087269545
+"laço Python ocupado, sem alocar",90,4.115498973987997
+"laço Python ocupado, sem alocar",91,4.224842006806284
+"laço Python ocupado, sem alocar",92,4.195911984425038
+"laço Python ocupado, sem alocar",93,4.237190005369484
+"laço Python ocupado, sem alocar",94,4.2913699871860445
+"laço Python ocupado, sem alocar",95,3.9151509990915656
+"laço Python ocupado, sem alocar",96,4.56071796361357
+"laço Python ocupado, sem alocar",97,3.8871950237080455
+"laço Python ocupado, sem alocar",98,4.393782000988722
+"laço Python ocupado, sem alocar",99,4.019583982881159
+preprocess_lento,0,5.136147956363857
+preprocess_lento,1,4.301205975934863
+preprocess_lento,2,4.263176990207285
+preprocess_lento,3,3.829093009699136
+preprocess_lento,4,4.041392996441573
+preprocess_lento,5,4.416023031808436
+preprocess_lento,6,4.157391027547419
+preprocess_lento,7,3.9767759735696018
+preprocess_lento,8,4.015412006992847
+preprocess_lento,9,3.8914569886401296
+preprocess_lento,10,4.119209013879299
+preprocess_lento,11,4.069857997819781
+preprocess_lento,12,4.105939995497465
+preprocess_lento,13,4.1245020111091435
+preprocess_lento,14,3.8744330522604287
+preprocess_lento,15,4.298974992707372
+preprocess_lento,16,4.217555979266763
+preprocess_lento,17,4.650624003261328
+preprocess_lento,18,4.108037974219769
+preprocess_lento,19,4.056753008626401
+preprocess_lento,20,5.0437969621270895
+preprocess_lento,21,4.616349993739277
+preprocess_lento,22,4.689761030022055
+preprocess_lento,23,4.249699995853007
+preprocess_lento,24,4.3918059673160315
+preprocess_lento,25,4.221628012601286
+preprocess_lento,26,4.411403031554073
+preprocess_lento,27,5.930394981987774
+preprocess_lento,28,5.234165000729263
+preprocess_lento,29,5.145817005541176
+preprocess_lento,30,4.907559021376073
+preprocess_lento,31,4.9907759530469775
+preprocess_lento,32,5.126482981722802
+preprocess_lento,33,4.535090993158519
+preprocess_lento,34,4.239460977260023
+preprocess_lento,35,4.147417028434575
+preprocess_lento,36,4.040542000439018
+preprocess_lento,37,6.359000981319696
+preprocess_lento,38,4.674863012041897
+preprocess_lento,39,4.213601991068572
+preprocess_lento,40,4.159333009738475
+preprocess_lento,41,4.154151014517993
+preprocess_lento,42,4.314387042541057
+preprocess_lento,43,4.383392981253564
+preprocess_lento,44,5.318370996974409
+preprocess_lento,45,5.1898600067943335
+preprocess_lento,46,6.746202998328954
+preprocess_lento,47,6.014905986376107
+preprocess_lento,48,5.472223972901702
+preprocess_lento,49,5.4108439944684505
+preprocess_lento,50,4.242038994561881
+preprocess_lento,51,5.545654974412173
+preprocess_lento,52,4.388438013847917
+preprocess_lento,53,4.137216950766742
+preprocess_lento,54,5.8353900094516575
+preprocess_lento,55,4.328262002673
+preprocess_lento,56,5.336523987352848
+preprocess_lento,57,4.196822992525995
+preprocess_lento,58,5.551817012019455
+preprocess_lento,59,3.794268995989114
+preprocess_lento,60,4.05778200365603
+preprocess_lento,61,4.480401985347271
+preprocess_lento,62,4.532636026851833
+preprocess_lento,63,3.9285850361920893
+preprocess_lento,64,4.231019993312657
+preprocess_lento,65,4.462620010599494
+preprocess_lento,66,4.532516992185265
+preprocess_lento,67,4.763022996485233
+preprocess_lento,68,3.929066995624453
+preprocess_lento,69,4.208410042338073
+preprocess_lento,70,4.289183998480439
+preprocess_lento,71,4.76798799354583
+preprocess_lento,72,4.244319978170097
+preprocess_lento,73,3.938277019187808
+preprocess_lento,74,5.179170984774828
+preprocess_lento,75,4.178443050477654
+preprocess_lento,76,4.269100027158856
+preprocess_lento,77,4.159266012720764
+preprocess_lento,78,3.7271689507178962
+preprocess_lento,79,4.055666038766503
+preprocess_lento,80,4.530131001956761
+preprocess_lento,81,4.411782021634281
+preprocess_lento,82,4.466851009055972
+preprocess_lento,83,3.934606967959553
+preprocess_lento,84,4.312966018915176
+preprocess_lento,85,4.448633990250528
+preprocess_lento,86,4.399564990308136
+preprocess_lento,87,4.279721004422754
+preprocess_lento,88,4.577715008053929
+preprocess_lento,89,4.319680971093476
+preprocess_lento,90,4.0478259907104075
+preprocess_lento,91,4.591421049553901
+preprocess_lento,92,4.444717022124678
+preprocess_lento,93,4.248194978572428
+preprocess_lento,94,4.737669019959867
+preprocess_lento,95,4.260226036421955
+preprocess_lento,96,4.4742010068148375
+preprocess_lento,97,4.214140004478395
+preprocess_lento,98,4.395484982524067
+preprocess_lento,99,4.410766006913036

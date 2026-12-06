@@ -1,0 +1,31 @@
+# pesos do modelo (94 MB, gerados de novo na primeira execução)
+*.pt
+*.pt.json
+*.onnx
+artefatos/
+
+# ambiente
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# material da disciplina (do professor, não redistribuir)
+notebooks_aulas/
+ementa_trabalhos/
+tartaruga_e_apoio.zip
+
+# anotações e ferramentas locais
+CLAUDE.md
+.claude/
+docs/*
+!docs/trabalho1-hipotese-ia.md
+trabalho1/gerar_relatorio.py
+
+# relatório (entregue à parte) e arquivos temporários do Word
+*.docx
+~$*
+~WRL*.tmp
+
+# perfil bruto do py-spy só da rodada oficial (12 MB cada)
+trabalho1/resultados_*/pyspy_raw.txt

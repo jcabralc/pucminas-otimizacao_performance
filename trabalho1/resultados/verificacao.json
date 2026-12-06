@@ -1,0 +1,184 @@
+{
+  "args": {
+    "threads": 4,
+    "n": 100,
+    "aquecimento": 10,
+    "rodadas": 5
+  },
+  "saida_identica_rapido": true,
+  "pred_identica_eval": true,
+  "resumos": {
+    "baseline": {
+      "nome": "baseline",
+      "p50": 10.37307598744519,
+      "p95": 13.729159728973173,
+      "p99": 14.043987291515808,
+      "cv": 17.84035870839111,
+      "n": 100
+    },
+    "só preprocess_lento": {
+      "nome": "só preprocess_lento",
+      "p50": 4.772360494825989,
+      "p95": 6.130255947937258,
+      "p99": 6.740094343549574,
+      "cv": 21.53722152448795,
+      "n": 100
+    },
+    "só preprocess_rapido": {
+      "nome": "só preprocess_rapido",
+      "p50": 0.9570714901201427,
+      "p95": 1.2545848032459617,
+      "p99": 1.4621039282064892,
+      "cv": 22.546330829420818,
+      "n": 100
+    },
+    "só modelo (treino)": {
+      "nome": "só modelo (treino)",
+      "p50": 4.178113536909223,
+      "p95": 5.395564608625135,
+      "p99": 6.646601491374897,
+      "cv": 13.04761120443964,
+      "n": 100
+    },
+    "só modelo (eval+no_grad)": {
+      "nome": "só modelo (eval+no_grad)",
+      "p50": 4.036561498651281,
+      "p95": 4.698053729953244,
+      "p99": 6.269989724969496,
+      "cv": 11.45566206365067,
+      "n": 100
+    },
+    "REMOVIDO pré-proc. (vetor pronto)": {
+      "nome": "REMOVIDO pré-proc. (vetor pronto)",
+      "p50": 4.137241514399648,
+      "p95": 5.33277926442679,
+      "p99": 5.824979661265388,
+      "cv": 11.39586316028768,
+      "n": 100
+    },
+    "SUBST. pré-proc. -> rápido": {
+      "nome": "SUBST. pré-proc. -> rápido",
+      "p50": 5.542010476347059,
+      "p95": 6.412408541655168,
+      "p99": 6.899660147610125,
+      "cv": 8.48388902505573,
+      "n": 100
+    },
+    "SUBST. modelo -> eval+no_grad": {
+      "nome": "SUBST. modelo -> eval+no_grad",
+      "p50": 10.02455348498188,
+      "p95": 13.705278834095225,
+      "p99": 14.531274453038352,
+      "cv": 18.342439219069945,
+      "n": 100
+    }
+  },
+  "p_pre": 0.5666700798541504,
+  "s_pre": 4.9864200784279,
+  "p_mod": 0.4083149345653971,
+  "s_mod": 1.0350674796618948,
+  "origem_p": "etapa 2 (cronômetro dentro do serviço)",
+  "interferencia": {
+    "nada (modelo em sequência)": {
+      "nome": "modelo após nada (modelo em sequência)",
+      "p50": 3.947158489609137,
+      "p95": 5.085826668073423,
+      "p99": 5.984341792063795,
+      "cv": 14.265290853099946,
+      "n": 100
+    },
+    "time.sleep (CPU ociosa)": {
+      "nome": "modelo após time.sleep (CPU ociosa)",
+      "p50": 4.112335998797789,
+      "p95": 5.196611941209994,
+      "p99": 5.81627597101033,
+      "cv": 10.741297153210748,
+      "n": 100
+    },
+    "laço Python ocupado, sem alocar": {
+      "nome": "modelo após laço Python ocupado, sem alocar",
+      "p50": 4.24072498572059,
+      "p95": 5.077505891676992,
+      "p99": 5.157244838774205,
+      "cv": 8.407903198432445,
+      "n": 100
+    },
+    "preprocess_lento": {
+      "nome": "modelo após preprocess_lento",
+      "p50": 4.317034006817266,
+      "p95": 5.565995661891065,
+      "p99": 6.36287300148979,
+      "cv": 12.562364551921757,
+      "n": 100
+    }
+  },
+  "tabela": [
+    {
+      "experimento": "REMOVIDO pré-proc. (vetor pronto)",
+      "previsto_ms": 4.4949641893064545,
+      "medido_ms": 4.137241514399648,
+      "erro_rel": -0.07958298661373789,
+      "base": "T·(1-p), p_pre=56.7%",
+      "ganho_medido_x": 2.5072444891944916,
+      "teto_amdahl_x": null
+    },
+    {
+      "experimento": "SUBST. pré-proc. -> rápido",
+      "previsto_ms": 5.673788216501525,
+      "medido_ms": 5.542010476347059,
+      "erro_rel": -0.023225706551965864,
+      "base": "Amdahl com p_pre=56.7%, s=5.0x",
+      "ganho_medido_x": 1.8717171379803061,
+      "teto_amdahl_x": null
+    },
+    {
+      "experimento": "SUBST. modelo -> eval+no_grad",
+      "previsto_ms": 10.229580344592812,
+      "medido_ms": 10.02455348498188,
+      "erro_rel": -0.020042548443280545,
+      "base": "Amdahl com p_mod=40.8%, s=1.04x",
+      "ganho_medido_x": 1.0347668854264127,
+      "teto_amdahl_x": null
+    }
+  ],
+  "amostragem": {
+    "ferramenta": "amostrador SIGALRM 1 ms (ponderado)",
+    "fracoes": {
+      "pré-processamento": 0.5244253350638912,
+      "outros (conversão, argmax...)": 0.028123105069661078,
+      "modelo/torch": 0.4474515598664477
+    },
+    "linhas_pre": {
+      "preprocess_lento:191": 0.4209477245160552,
+      "preprocess_lento:192": 0.03751868106577989,
+      "preprocess_lento:182": 0.024195992451573126,
+      "<genexpr>:193": 0.021056638478647274,
+      "preprocess_lento:195": 0.006820069780674224,
+      "preprocess_lento:185": 0.004831017115926135,
+      "preprocess_lento:181": 0.0038322588450434604,
+      "preprocess_lento:178": 0.0036829558887725104,
+      "preprocess_lento:177": 0.000757500586482816,
+      "preprocess_lento:180": 0.00037477324174987496
+    }
+  },
+  "pyspy": {
+    "ferramenta": "py-spy 500 Hz (--idle)",
+    "fracoes": {
+      "modelo/torch": 0.279126213592233,
+      "pré-processamento": 0.6864518976169461,
+      "outros (conversão, argmax...)": 0.03442188879082083
+    },
+    "linhas_pre": {
+      "preprocess_lento (tartaruga.py:191)": 0.4589585172109444,
+      "preprocess_lento (tartaruga.py:190)": 0.05163283318623124,
+      "preprocess_lento (tartaruga.py:181)": 0.050529567519858785,
+      "preprocess_lento (tartaruga.py:192)": 0.0469991173874669,
+      "preprocess_lento (tartaruga.py:195)": 0.017210944395410415,
+      "preprocess_lento (tartaruga.py:178)": 0.016107678729037952,
+      "preprocess_lento.<locals>.<genexpr> (tartaruga.py:193)": 0.012135922330097087,
+      "preprocess_lento (tartaruga.py:185)": 0.01147396293027361,
+      "preprocess_lento (tartaruga.py:189)": 0.007281553398058253,
+      "preprocess_lento (tartaruga.py:193)": 0.006840247131509268
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "media_timeit_ms": 13.718520689872093,
+  "media_amostras_ms": 12.77014969557058,
+  "timeit_rodadas_s": [
+    0.29714317101752385,
+    0.28170800098450854,
+    0.2660320930299349,
+    0.2986288219690323,
+    0.22833998198620975
+  ],
+  "medir": {
+    "nome": "medir(), mesmo chamado",
+    "p50": 11.742889502784237,
+    "p95": 15.18351069826167,
+    "p99": 15.770342703326682,
+    "cv": 18.235113233434035,
+    "n": 100
+  },
+  "hipoteses": [
+    {
+      "afirmacao": "H1 pré-processamento é o maior componente, entre 40% e 60% do fim a fim",
+      "previsto": [
+        0.4,
+        0.6
+      ],
+      "medido": 0.5666700798541504,
+      "veredito": "confirmada"
+    },
+    {
+      "afirmacao": "H2 modelo fica entre 25% e 45% do fim a fim",
+      "previsto": [
+        0.25,
+        0.45
+      ],
+      "medido": 0.4083149345653971,
+      "veredito": "confirmada"
+    },
+    {
+      "afirmacao": "H3 conversão lista->tensor custa entre 3% e 10% do fim a fim",
+      "previsto": [
+        0.03,
+        0.1
+      ],
+      "medido": 0.02228665667895605,
+      "veredito": "refutada"
+    },
+    {
+      "afirmacao": "H4 média do timeit fica entre o p50 e o p95",
+      "previsto": [
+        11.742889502784237,
+        15.18351069826167
+      ],
+      "medido": 13.718520689872093,
+      "veredito": "confirmada"
+    },
+    {
+      "afirmacao": "H5 linha do md5 responde por > 60% do pré-processamento (amostragem)",
+      "previsto": [
+        0.6,
+        1.0
+      ],
+      "medido": 0.8026838071520148,
+      "veredito": "confirmada"
+    }
+  ]
+}

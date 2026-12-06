@@ -1,0 +1,601 @@
+variante,i,latencia_ms
+pré-processamento (preprocess_lento),0,9.093621978536248
+pré-processamento (preprocess_lento),1,7.718053995631635
+pré-processamento (preprocess_lento),2,8.27133102575317
+pré-processamento (preprocess_lento),3,3.9467380265705287
+pré-processamento (preprocess_lento),4,6.825790973380208
+pré-processamento (preprocess_lento),5,5.045216006692499
+pré-processamento (preprocess_lento),6,4.42479201592505
+pré-processamento (preprocess_lento),7,3.553961985744536
+pré-processamento (preprocess_lento),8,7.458854001015425
+pré-processamento (preprocess_lento),9,5.246457003522664
+pré-processamento (preprocess_lento),10,6.112402013968676
+pré-processamento (preprocess_lento),11,6.085416011046618
+pré-processamento (preprocess_lento),12,5.231573013588786
+pré-processamento (preprocess_lento),13,5.328840983565897
+pré-processamento (preprocess_lento),14,5.087259050924331
+pré-processamento (preprocess_lento),15,5.067356978543103
+pré-processamento (preprocess_lento),16,4.583863017614931
+pré-processamento (preprocess_lento),17,5.887050007004291
+pré-processamento (preprocess_lento),18,5.485219007823616
+pré-processamento (preprocess_lento),19,5.523800966329873
+pré-processamento (preprocess_lento),20,6.49982102913782
+pré-processamento (preprocess_lento),21,5.584714002907276
+pré-processamento (preprocess_lento),22,5.459389998577535
+pré-processamento (preprocess_lento),23,7.5110289617441595
+pré-processamento (preprocess_lento),24,6.877486011944711
+pré-processamento (preprocess_lento),25,8.156081021297723
+pré-processamento (preprocess_lento),26,5.173020996153355
+pré-processamento (preprocess_lento),27,7.4949319823645055
+pré-processamento (preprocess_lento),28,6.502823031041771
+pré-processamento (preprocess_lento),29,9.611852001398802
+pré-processamento (preprocess_lento),30,7.15204601874575
+pré-processamento (preprocess_lento),31,6.985482992604375
+pré-processamento (preprocess_lento),32,10.688995011150837
+pré-processamento (preprocess_lento),33,9.062630007974803
+pré-processamento (preprocess_lento),34,9.44692303892225
+pré-processamento (preprocess_lento),35,10.023592039942741
+pré-processamento (preprocess_lento),36,9.50560998171568
+pré-processamento (preprocess_lento),37,8.98938998579979
+pré-processamento (preprocess_lento),38,8.820222050417215
+pré-processamento (preprocess_lento),39,9.001663012895733
+pré-processamento (preprocess_lento),40,5.6993349571712315
+pré-processamento (preprocess_lento),41,8.357993967365474
+pré-processamento (preprocess_lento),42,5.315341986715794
+pré-processamento (preprocess_lento),43,6.633274955675006
+pré-processamento (preprocess_lento),44,8.573269005864859
+pré-processamento (preprocess_lento),45,8.321831992361695
+pré-processamento (preprocess_lento),46,6.918772007338703
+pré-processamento (preprocess_lento),47,5.75303501682356
+pré-processamento (preprocess_lento),48,6.027764000464231
+pré-processamento (preprocess_lento),49,8.177957031875849
+pré-processamento (preprocess_lento),50,6.086439010687172
+pré-processamento (preprocess_lento),51,9.662081021815538
+pré-processamento (preprocess_lento),52,4.075167991686612
+pré-processamento (preprocess_lento),53,6.4335250062868
+pré-processamento (preprocess_lento),54,7.934933993965387
+pré-processamento (preprocess_lento),55,7.344693993218243
+pré-processamento (preprocess_lento),56,6.460403965320438
+pré-processamento (preprocess_lento),57,5.309746018610895
+pré-processamento (preprocess_lento),58,4.252125974744558
+pré-processamento (preprocess_lento),59,5.731567973271012
+pré-processamento (preprocess_lento),60,9.328862943220884
+pré-processamento (preprocess_lento),61,8.883092028554529
+pré-processamento (preprocess_lento),62,5.744313006289303
+pré-processamento (preprocess_lento),63,4.9621950020082295
+pré-processamento (preprocess_lento),64,6.715279014315456
+pré-processamento (preprocess_lento),65,6.495077977888286
+pré-processamento (preprocess_lento),66,4.292544035706669
+pré-processamento (preprocess_lento),67,6.827621022239327
+pré-processamento (preprocess_lento),68,3.25296598020941
+pré-processamento (preprocess_lento),69,10.996951023116708
+pré-processamento (preprocess_lento),70,6.879550986923277
+pré-processamento (preprocess_lento),71,15.533043013419956
+pré-processamento (preprocess_lento),72,9.909956017509103
+pré-processamento (preprocess_lento),73,5.039757001213729
+pré-processamento (preprocess_lento),74,8.368675014935434
+pré-processamento (preprocess_lento),75,11.911252979189157
+pré-processamento (preprocess_lento),76,9.725621959660202
+pré-processamento (preprocess_lento),77,9.279801975935698
+pré-processamento (preprocess_lento),78,5.3470220300368965
+pré-processamento (preprocess_lento),79,5.16238302225247
+pré-processamento (preprocess_lento),80,12.698411010205746
+pré-processamento (preprocess_lento),81,8.482248988002539
+pré-processamento (preprocess_lento),82,8.475909009575844
+pré-processamento (preprocess_lento),83,4.485286015551537
+pré-processamento (preprocess_lento),84,6.791170977521688
+pré-processamento (preprocess_lento),85,8.404254971537739
+pré-processamento (preprocess_lento),86,5.290018976666033
+pré-processamento (preprocess_lento),87,6.361906009260565
+pré-processamento (preprocess_lento),88,7.93610600521788
+pré-processamento (preprocess_lento),89,8.103803964331746
+pré-processamento (preprocess_lento),90,4.161744029261172
+pré-processamento (preprocess_lento),91,8.298788976389915
+pré-processamento (preprocess_lento),92,7.982190989423543
+pré-processamento (preprocess_lento),93,8.141050988342613
+pré-processamento (preprocess_lento),94,8.557761029805988
+pré-processamento (preprocess_lento),95,7.909854990430176
+pré-processamento (preprocess_lento),96,8.722055004909635
+pré-processamento (preprocess_lento),97,7.060611969791353
+pré-processamento (preprocess_lento),98,8.41682800091803
+pré-processamento (preprocess_lento),99,5.762141023296863
+conversão lista -> tensor,0,0.3081320319324732
+conversão lista -> tensor,1,0.2665490028448403
+conversão lista -> tensor,2,0.2773249871097505
+conversão lista -> tensor,3,0.2786669647321105
+conversão lista -> tensor,4,0.21838204702362418
+conversão lista -> tensor,5,0.19623199477791786
+conversão lista -> tensor,6,0.19569601863622665
+conversão lista -> tensor,7,0.19120500655844808
+conversão lista -> tensor,8,0.33041200367733836
+conversão lista -> tensor,9,0.31545403180643916
+conversão lista -> tensor,10,0.3180400235578418
+conversão lista -> tensor,11,0.20117301028221846
+conversão lista -> tensor,12,0.19386899657547474
+conversão lista -> tensor,13,0.19544997485354543
+conversão lista -> tensor,14,0.20728196250274777
+conversão lista -> tensor,15,0.22109004203230143
+conversão lista -> tensor,16,0.1942759845405817
+conversão lista -> tensor,17,0.2162379678338766
+conversão lista -> tensor,18,0.1956589985638857
+conversão lista -> tensor,19,0.20310399122536182
+conversão lista -> tensor,20,0.21807797020301223
+conversão lista -> tensor,21,0.22262404672801495
+conversão lista -> tensor,22,0.23998995311558247
+conversão lista -> tensor,23,0.24041603319346905
+conversão lista -> tensor,24,0.23272901307791471
+conversão lista -> tensor,25,0.3475099802017212
+conversão lista -> tensor,26,0.2389929722994566
+conversão lista -> tensor,27,0.2668389934115112
+conversão lista -> tensor,28,0.4177939845249057
+conversão lista -> tensor,29,0.3531209658831358
+conversão lista -> tensor,30,0.342977000400424
+conversão lista -> tensor,31,0.24183699861168861
+conversão lista -> tensor,32,0.3114900318905711
+conversão lista -> tensor,33,0.31463499180972576
+conversão lista -> tensor,34,0.3082919865846634
+conversão lista -> tensor,35,0.4193219938315451
+conversão lista -> tensor,36,0.36157300928607583
+conversão lista -> tensor,37,0.3179360064677894
+conversão lista -> tensor,38,0.3603699733503163
+conversão lista -> tensor,39,0.3170589916408062
+conversão lista -> tensor,40,0.8465940481983125
+conversão lista -> tensor,41,0.3176360041834414
+conversão lista -> tensor,42,0.3270810120739043
+conversão lista -> tensor,43,0.9540379978716373
+conversão lista -> tensor,44,0.3693540347740054
+conversão lista -> tensor,45,0.3726499853655696
+conversão lista -> tensor,46,0.24214497534558177
+conversão lista -> tensor,47,0.20721601322293282
+conversão lista -> tensor,48,0.2212109975516796
+conversão lista -> tensor,49,0.30577497091144323
+conversão lista -> tensor,50,0.332256022375077
+conversão lista -> tensor,51,0.3037520218640566
+conversão lista -> tensor,52,0.26642699958756566
+conversão lista -> tensor,53,0.28171896701678634
+conversão lista -> tensor,54,0.3088280209340155
+conversão lista -> tensor,55,0.3234350006096065
+conversão lista -> tensor,56,0.311519019305706
+conversão lista -> tensor,57,0.23989297915250063
+conversão lista -> tensor,58,0.3474520053714514
+conversão lista -> tensor,59,0.29275601264089346
+conversão lista -> tensor,60,0.3859440330415964
+conversão lista -> tensor,61,0.3180449712090194
+conversão lista -> tensor,62,0.28425001073628664
+conversão lista -> tensor,63,0.3609980340115726
+conversão lista -> tensor,64,0.24738401407375932
+conversão lista -> tensor,65,0.2593829995021224
+conversão lista -> tensor,66,0.30933698872104287
+conversão lista -> tensor,67,0.23357401369139552
+conversão lista -> tensor,68,0.2216729917563498
+conversão lista -> tensor,69,0.9165879455395043
+conversão lista -> tensor,70,1.325054035987705
+conversão lista -> tensor,71,0.36057597026228905
+conversão lista -> tensor,72,1.049518003128469
+conversão lista -> tensor,73,0.796514970716089
+conversão lista -> tensor,74,0.430819985922426
+conversão lista -> tensor,75,0.38978998782113194
+conversão lista -> tensor,76,0.5547250038944185
+conversão lista -> tensor,77,0.27419900288805366
+conversão lista -> tensor,78,0.2484479919075966
+conversão lista -> tensor,79,0.3847259795293212
+conversão lista -> tensor,80,0.4873750149272382
+conversão lista -> tensor,81,0.37686602445319295
+conversão lista -> tensor,82,0.33638201421126723
+conversão lista -> tensor,83,0.4781010211445391
+conversão lista -> tensor,84,0.24807598674669862
+conversão lista -> tensor,85,0.3560219774954021
+conversão lista -> tensor,86,0.37075200816616416
+conversão lista -> tensor,87,0.2914319629780948
+conversão lista -> tensor,88,0.3039150033146143
+conversão lista -> tensor,89,0.2739140181802213
+conversão lista -> tensor,90,0.28108799597248435
+conversão lista -> tensor,91,0.2993210218846798
+conversão lista -> tensor,92,0.27857901295647025
+conversão lista -> tensor,93,0.3034499823115766
+conversão lista -> tensor,94,0.2639449667185545
+conversão lista -> tensor,95,0.28053997084498405
+conversão lista -> tensor,96,0.26495399652048945
+conversão lista -> tensor,97,0.197253015358001
+conversão lista -> tensor,98,0.2796519547700882
+conversão lista -> tensor,99,0.22079399786889553
+"modelo (modo treino, com grafo)",0,4.445459984708577
+"modelo (modo treino, com grafo)",1,4.4216340174898505
+"modelo (modo treino, com grafo)",2,4.370291018858552
+"modelo (modo treino, com grafo)",3,6.223083997610956
+"modelo (modo treino, com grafo)",4,4.646938003133982
+"modelo (modo treino, com grafo)",5,4.554298997391015
+"modelo (modo treino, com grafo)",6,4.488612990826368
+"modelo (modo treino, com grafo)",7,4.114159964956343
+"modelo (modo treino, com grafo)",8,4.493114014621824
+"modelo (modo treino, com grafo)",9,4.9019239959307015
+"modelo (modo treino, com grafo)",10,4.498502996284515
+"modelo (modo treino, com grafo)",11,4.215052991639823
+"modelo (modo treino, com grafo)",12,3.881887998431921
+"modelo (modo treino, com grafo)",13,4.203516989946365
+"modelo (modo treino, com grafo)",14,4.40857803914696
+"modelo (modo treino, com grafo)",15,4.6900269808247685
+"modelo (modo treino, com grafo)",16,4.243671020958573
+"modelo (modo treino, com grafo)",17,4.628344031516463
+"modelo (modo treino, com grafo)",18,4.661691025830805
+"modelo (modo treino, com grafo)",19,4.550967016257346
+"modelo (modo treino, com grafo)",20,4.938860016409308
+"modelo (modo treino, com grafo)",21,5.154764978215098
+"modelo (modo treino, com grafo)",22,5.068492027930915
+"modelo (modo treino, com grafo)",23,4.848381970077753
+"modelo (modo treino, com grafo)",24,5.0291509833186865
+"modelo (modo treino, com grafo)",25,5.080252012703568
+"modelo (modo treino, com grafo)",26,4.688685992732644
+"modelo (modo treino, com grafo)",27,5.145985982380807
+"modelo (modo treino, com grafo)",28,5.903898971155286
+"modelo (modo treino, com grafo)",29,5.444563983473927
+"modelo (modo treino, com grafo)",30,4.967300978023559
+"modelo (modo treino, com grafo)",31,5.488172988407314
+"modelo (modo treino, com grafo)",32,5.393558996729553
+"modelo (modo treino, com grafo)",33,5.228058958891779
+"modelo (modo treino, com grafo)",34,5.736649967730045
+"modelo (modo treino, com grafo)",35,6.1459209537133574
+"modelo (modo treino, com grafo)",36,5.167869967408478
+"modelo (modo treino, com grafo)",37,5.2517729927785695
+"modelo (modo treino, com grafo)",38,6.11330900574103
+"modelo (modo treino, com grafo)",39,5.078602989669889
+"modelo (modo treino, com grafo)",40,5.566665960941464
+"modelo (modo treino, com grafo)",41,5.320851982105523
+"modelo (modo treino, com grafo)",42,5.367108969949186
+"modelo (modo treino, com grafo)",43,5.434150050859898
+"modelo (modo treino, com grafo)",44,4.277092986740172
+"modelo (modo treino, com grafo)",45,4.305850015953183
+"modelo (modo treino, com grafo)",46,4.611181037034839
+"modelo (modo treino, com grafo)",47,4.437824012711644
+"modelo (modo treino, com grafo)",48,4.69097204040736
+"modelo (modo treino, com grafo)",49,4.222680989187211
+"modelo (modo treino, com grafo)",50,4.412823996972293
+"modelo (modo treino, com grafo)",51,4.440345976036042
+"modelo (modo treino, com grafo)",52,4.286771989427507
+"modelo (modo treino, com grafo)",53,4.6832250081934035
+"modelo (modo treino, com grafo)",54,9.371772001031786
+"modelo (modo treino, com grafo)",55,5.604082019999623
+"modelo (modo treino, com grafo)",56,6.307306990493089
+"modelo (modo treino, com grafo)",57,5.185472022276372
+"modelo (modo treino, com grafo)",58,4.471978987567127
+"modelo (modo treino, com grafo)",59,5.411033984273672
+"modelo (modo treino, com grafo)",60,5.710380966775119
+"modelo (modo treino, com grafo)",61,5.744724010583013
+"modelo (modo treino, com grafo)",62,4.967290966305882
+"modelo (modo treino, com grafo)",63,4.849448974709958
+"modelo (modo treino, com grafo)",64,4.691431997343898
+"modelo (modo treino, com grafo)",65,4.378919024020433
+"modelo (modo treino, com grafo)",66,4.291379009373486
+"modelo (modo treino, com grafo)",67,4.943785956129432
+"modelo (modo treino, com grafo)",68,5.473017052281648
+"modelo (modo treino, com grafo)",69,7.171100005507469
+"modelo (modo treino, com grafo)",70,8.842646959237754
+"modelo (modo treino, com grafo)",71,9.670212981291115
+"modelo (modo treino, com grafo)",72,5.674410960637033
+"modelo (modo treino, com grafo)",73,5.203437001910061
+"modelo (modo treino, com grafo)",74,5.16991998301819
+"modelo (modo treino, com grafo)",75,5.234844982624054
+"modelo (modo treino, com grafo)",76,4.3387930491007864
+"modelo (modo treino, com grafo)",77,6.049127026926726
+"modelo (modo treino, com grafo)",78,5.082521005533636
+"modelo (modo treino, com grafo)",79,7.704498013481498
+"modelo (modo treino, com grafo)",80,5.298593023326248
+"modelo (modo treino, com grafo)",81,8.264551986940205
+"modelo (modo treino, com grafo)",82,6.771669024601579
+"modelo (modo treino, com grafo)",83,5.708472977858037
+"modelo (modo treino, com grafo)",84,6.328010989818722
+"modelo (modo treino, com grafo)",85,7.057075039483607
+"modelo (modo treino, com grafo)",86,4.591293982230127
+"modelo (modo treino, com grafo)",87,4.596554033923894
+"modelo (modo treino, com grafo)",88,4.814271000213921
+"modelo (modo treino, com grafo)",89,4.631971009075642
+"modelo (modo treino, com grafo)",90,4.281437955796719
+"modelo (modo treino, com grafo)",91,4.66256495565176
+"modelo (modo treino, com grafo)",92,4.604529996868223
+"modelo (modo treino, com grafo)",93,4.62625699583441
+"modelo (modo treino, com grafo)",94,4.279330023564398
+"modelo (modo treino, com grafo)",95,4.242635041009635
+"modelo (modo treino, com grafo)",96,4.067411995492876
+"modelo (modo treino, com grafo)",97,4.884561989456415
+"modelo (modo treino, com grafo)",98,5.129698023665696
+"modelo (modo treino, com grafo)",99,4.553344973828644
+pós-processamento (argmax/item),0,0.02994498936459422
+pós-processamento (argmax/item),1,0.029950984753668308
+pós-processamento (argmax/item),2,0.029592018108814955
+pós-processamento (argmax/item),3,0.03106601070612669
+pós-processamento (argmax/item),4,0.029786955565214157
+pós-processamento (argmax/item),5,0.02646702341735363
+pós-processamento (argmax/item),6,0.027776986826211214
+pós-processamento (argmax/item),7,0.025473011191934347
+pós-processamento (argmax/item),8,0.03262900281697512
+pós-processamento (argmax/item),9,0.028947019018232822
+pós-processamento (argmax/item),10,0.02846098504960537
+pós-processamento (argmax/item),11,0.026726978830993176
+pós-processamento (argmax/item),12,0.027687987312674522
+pós-processamento (argmax/item),13,0.025792047381401062
+pós-processamento (argmax/item),14,0.02588098868727684
+pós-processamento (argmax/item),15,0.028008013032376766
+pós-processamento (argmax/item),16,0.02692698035389185
+pós-processamento (argmax/item),17,0.026340014301240444
+pós-processamento (argmax/item),18,0.027164991479367018
+pós-processamento (argmax/item),19,0.02631999086588621
+pós-processamento (argmax/item),20,0.033217016607522964
+pós-processamento (argmax/item),21,0.029681017622351646
+pós-processamento (argmax/item),22,0.036442012060433626
+pós-processamento (argmax/item),23,0.02781499642878771
+pós-processamento (argmax/item),24,0.037860008887946606
+pós-processamento (argmax/item),25,0.030081020668148994
+pós-processamento (argmax/item),26,0.03577600000426173
+pós-processamento (argmax/item),27,0.030316004995256662
+pós-processamento (argmax/item),28,0.03222702071070671
+pós-processamento (argmax/item),29,0.030387018341571093
+pós-processamento (argmax/item),30,0.035514996852725744
+pós-processamento (argmax/item),31,0.030566006898880005
+pós-processamento (argmax/item),32,0.03301497781649232
+pós-processamento (argmax/item),33,0.03727601142600179
+pós-processamento (argmax/item),34,0.03506604116410017
+pós-processamento (argmax/item),35,0.03929203376173973
+pós-processamento (argmax/item),36,0.03837002441287041
+pós-processamento (argmax/item),37,0.03222201485186815
+pós-processamento (argmax/item),38,0.030189985409379005
+pós-processamento (argmax/item),39,0.038910016883164644
+pós-processamento (argmax/item),40,0.03928999649360776
+pós-processamento (argmax/item),41,0.03499805461615324
+pós-processamento (argmax/item),42,0.5410570302046835
+pós-processamento (argmax/item),43,0.04201795672997832
+pós-processamento (argmax/item),44,0.033815973438322544
+pós-processamento (argmax/item),45,0.031356990803033113
+pós-processamento (argmax/item),46,0.027009984478354454
+pós-processamento (argmax/item),47,0.026857946068048477
+pós-processamento (argmax/item),48,0.030879979021847248
+pós-processamento (argmax/item),49,0.0306740403175354
+pós-processamento (argmax/item),50,0.0356250093318522
+pós-processamento (argmax/item),51,0.028538983315229416
+pós-processamento (argmax/item),52,0.02685800427570939
+pós-processamento (argmax/item),53,0.034931988921016455
+pós-processamento (argmax/item),54,0.0339899561367929
+pós-processamento (argmax/item),55,0.037608027923852205
+pós-processamento (argmax/item),56,0.036137993447482586
+pós-processamento (argmax/item),57,0.03445800393819809
+pós-processamento (argmax/item),58,0.029360002372413874
+pós-processamento (argmax/item),59,0.03843399463221431
+pós-processamento (argmax/item),60,0.0675650080665946
+pós-processamento (argmax/item),61,0.034352007787674665
+pós-processamento (argmax/item),62,0.03630004357546568
+pós-processamento (argmax/item),63,0.036053010262548923
+pós-processamento (argmax/item),64,0.03066594945266843
+pós-processamento (argmax/item),65,0.029360991902649403
+pós-processamento (argmax/item),66,0.02839200897142291
+pós-processamento (argmax/item),67,0.029804010409861803
+pós-processamento (argmax/item),68,0.03986497176811099
+pós-processamento (argmax/item),69,0.03782100975513458
+pós-processamento (argmax/item),70,0.03545900108292699
+pós-processamento (argmax/item),71,0.06213004235178232
+pós-processamento (argmax/item),72,0.03242003731429577
+pós-processamento (argmax/item),73,0.03340700641274452
+pós-processamento (argmax/item),74,0.03463798202574253
+pós-processamento (argmax/item),75,0.035961042158305645
+pós-processamento (argmax/item),76,0.03508199006319046
+pós-processamento (argmax/item),77,0.031371950171887875
+pós-processamento (argmax/item),78,0.035164994187653065
+pós-processamento (argmax/item),79,0.032518000807613134
+pós-processamento (argmax/item),80,0.03661098890006542
+pós-processamento (argmax/item),81,0.043572974391281605
+pós-processamento (argmax/item),82,0.033739954233169556
+pós-processamento (argmax/item),83,0.033517018891870975
+pós-processamento (argmax/item),84,0.04005903610959649
+pós-processamento (argmax/item),85,0.04608696326613426
+pós-processamento (argmax/item),86,0.028130016289651394
+pós-processamento (argmax/item),87,0.03113300772383809
+pós-processamento (argmax/item),88,0.031076022423803806
+pós-processamento (argmax/item),89,0.03138801548629999
+pós-processamento (argmax/item),90,0.029240036383271217
+pós-processamento (argmax/item),91,0.02948299515992403
+pós-processamento (argmax/item),92,0.03076501889154315
+pós-processamento (argmax/item),93,0.029889983125030994
+pós-processamento (argmax/item),94,0.025806017220020294
+pós-processamento (argmax/item),95,0.026611960493028164
+pós-processamento (argmax/item),96,0.025941990315914154
+pós-processamento (argmax/item),97,0.04237500252202153
+pós-processamento (argmax/item),98,0.030745984986424446
+pós-processamento (argmax/item),99,0.030750001315027475
+fim a fim (soma das etapas),0,13.877158984541893
+fim a fim (soma das etapas),1,12.436188000719994
+fim a fim (soma das etapas),2,12.948539049830288
+fim a fim (soma das etapas),3,10.479554999619722
+fim a fim (soma das etapas),4,11.720897979103029
+fim a fim (soma das etapas),5,9.822214022278786
+fim a fim (soma das etapas),6,9.136878012213856
+fim a fim (soma das etapas),7,7.8847999684512615
+fim a fim (soma das etapas),8,12.315009022131562
+fim a fim (soma das etapas),9,10.492782050278038
+fim a fim (soma das etapas),10,10.957406018860638
+fim a fim (soma das etapas),11,10.528368991799653
+fim a fim (soma das etapas),12,9.335017995908856
+fim a fim (soma das etapas),13,9.753599995747209
+fim a fim (soma das etapas),14,9.729000041261315
+fim a fim (soma das etapas),15,10.00648201443255
+fim a fim (soma das etapas),16,9.048737003467977
+fim a fim (soma das etapas),17,10.75797202065587
+fim a fim (soma das etapas),18,10.369734023697674
+fim a fim (soma das etapas),19,10.304191964678466
+fim a fim (soma das etapas),20,11.689976032357663
+fim a fim (soma das etapas),21,10.991784045472741
+fim a fim (soma das etapas),22,10.804313991684467
+fim a fim (soma das etapas),23,12.62764196144417
+fim a fim (soma das etapas),24,12.177226017229259
+fim a fim (soma das etapas),25,13.613924034871161
+fim a fim (soma das etapas),26,10.136475961189717
+fim a fim (soma das etapas),27,12.93807296315208
+fim a fim (soma das etapas),28,12.85674300743267
+fim a fim (soma das etapas),29,15.439923969097435
+fim a fim (soma das etapas),30,12.497838994022459
+fim a fim (soma das etapas),31,12.746058986522257
+fim a fim (soma das etapas),32,16.427059017587453
+fim a fim (soma das etapas),33,14.64259997010231
+fim a fim (soma das etapas),34,15.52693103440106
+fim a fim (soma das etapas),35,16.628127021249384
+fim a fim (soma das etapas),36,15.073422982823104
+fim a fim (soma das etapas),37,14.591320999898016
+fim a fim (soma das etapas),38,15.32409101491794
+fim a fim (soma das etapas),39,14.436235011089593
+fim a fim (soma das etapas),40,12.151884962804615
+fim a fim (soma das etapas),41,14.031480008270591
+fim a fim (soma das etapas),42,11.550588998943567
+fim a fim (soma das etapas),43,13.06348096113652
+fim a fim (soma das etapas),44,13.253532000817358
+fim a fim (soma das etapas),45,13.03168898448348
+fim a fim (soma das etapas),46,11.799108004197478
+fim a fim (soma das etapas),47,10.424932988826185
+fim a fim (soma das etapas),48,10.970827017445117
+fim a fim (soma das etapas),49,12.737087032292038
+fim a fim (soma das etapas),50,10.867144039366394
+fim a fim (soma das etapas),51,14.434718003030866
+fim a fim (soma das etapas),52,8.655224984977394
+fim a fim (soma das etapas),53,11.433400970418006
+fim a fim (soma das etapas),54,17.649523972067982
+fim a fim (soma das etapas),55,13.309819041751325
+fim a fim (soma das etapas),56,13.115367968566716
+fim a fim (soma das etapas),57,10.769569023977965
+fim a fim (soma das etapas),58,9.10091697005555
+fim a fim (soma das etapas),59,11.473791964817792
+fim a fim (soma das etapas),60,15.492752951104194
+fim a fim (soma das etapas),61,14.980213018134236
+fim a fim (soma das etapas),62,11.032154026906937
+fim a fim (soma das etapas),63,10.208695020992309
+fim a fim (soma das etapas),64,11.684760975185782
+fim a fim (soma das etapas),65,11.162740993313491
+fim a fim (soma das etapas),66,8.921652042772621
+fim a fim (soma das etapas),67,12.034785002470016
+fim a fim (soma das etapas),68,8.987520996015519
+fim a fim (soma das etapas),69,19.122459983918816
+fim a fim (soma das etapas),70,17.082710983231664
+fim a fim (soma das etapas),71,25.625962007325143
+fim a fim (soma das etapas),72,16.6663050185889
+fim a fim (soma das etapas),73,11.073115980252624
+fim a fim (soma das etapas),74,14.004052965901792
+fim a fim (soma das etapas),75,17.57184899179265
+fim a fim (soma das etapas),76,14.654222002718598
+fim a fim (soma das etapas),77,15.634499955922365
+fim a fim (soma das etapas),78,10.713156021665782
+fim a fim (soma das etapas),79,13.284125016070902
+fim a fim (soma das etapas),80,18.520990037359297
+fim a fim (soma das etapas),81,17.16723997378722
+fim a fim (soma das etapas),82,15.61770000262186
+fim a fim (soma das etapas),83,10.705377033445984
+fim a fim (soma das etapas),84,13.407316990196705
+fim a fim (soma das etapas),85,15.863438951782882
+fim a fim (soma das etapas),86,10.280194983351976
+fim a fim (soma das etapas),87,11.281025013886392
+fim a fim (soma das etapas),88,13.08536803117022
+fim a fim (soma das etapas),89,13.041077007073909
+fim a fim (soma das etapas),90,8.753510017413646
+fim a fim (soma das etapas),91,13.290157949086279
+fim a fim (soma das etapas),92,12.89606501813978
+fim a fim (soma das etapas),93,13.10064794961363
+fim a fim (soma das etapas),94,13.126842037308961
+fim a fim (soma das etapas),95,12.459641962777823
+fim a fim (soma das etapas),96,13.080362987238914
+fim a fim (soma das etapas),97,12.18480197712779
+fim a fim (soma das etapas),98,13.85692396434024
+fim a fim (soma das etapas),99,10.56702999630943
+responder_baseline (sem instrumentação),0,10.594002960715443
+responder_baseline (sem instrumentação),1,9.666508005466312
+responder_baseline (sem instrumentação),2,9.918698982801288
+responder_baseline (sem instrumentação),3,6.77827000617981
+responder_baseline (sem instrumentação),4,11.245432018768042
+responder_baseline (sem instrumentação),5,10.204840975347906
+responder_baseline (sem instrumentação),6,11.357019015122205
+responder_baseline (sem instrumentação),7,9.926664992235601
+responder_baseline (sem instrumentação),8,13.403798977378756
+responder_baseline (sem instrumentação),9,8.311206009238958
+responder_baseline (sem instrumentação),10,9.525741043034941
+responder_baseline (sem instrumentação),11,10.518994007725269
+responder_baseline (sem instrumentação),12,9.779108979273587
+responder_baseline (sem instrumentação),13,10.23174001602456
+responder_baseline (sem instrumentação),14,10.114603966940194
+responder_baseline (sem instrumentação),15,9.946528007276356
+responder_baseline (sem instrumentação),16,9.310369030572474
+responder_baseline (sem instrumentação),17,10.459711018484086
+responder_baseline (sem instrumentação),18,10.172214999329299
+responder_baseline (sem instrumentação),19,10.135682008694857
+responder_baseline (sem instrumentação),20,10.849827958736569
+responder_baseline (sem instrumentação),21,12.758238997776061
+responder_baseline (sem instrumentação),22,12.72702997084707
+responder_baseline (sem instrumentação),23,13.726230012252927
+responder_baseline (sem instrumentação),24,12.846202007494867
+responder_baseline (sem instrumentação),25,13.363182020839304
+responder_baseline (sem instrumentação),26,12.674509023781866
+responder_baseline (sem instrumentação),27,10.457332013174891
+responder_baseline (sem instrumentação),28,7.458178966771811
+responder_baseline (sem instrumentação),29,9.42385703092441
+responder_baseline (sem instrumentação),30,9.500661981292069
+responder_baseline (sem instrumentação),31,8.903193986043334
+responder_baseline (sem instrumentação),32,9.980286005884409
+responder_baseline (sem instrumentação),33,10.539909009821713
+responder_baseline (sem instrumentação),34,10.270640021190047
+responder_baseline (sem instrumentação),35,13.065713981632143
+responder_baseline (sem instrumentação),36,13.991104031447321
+responder_baseline (sem instrumentação),37,12.407789996359497
+responder_baseline (sem instrumentação),38,10.514309979043901
+responder_baseline (sem instrumentação),39,9.396100998856127
+responder_baseline (sem instrumentação),40,7.184625021182001
+responder_baseline (sem instrumentação),41,12.75476097362116
+responder_baseline (sem instrumentação),42,9.516828984487802
+responder_baseline (sem instrumentação),43,10.099631967023015
+responder_baseline (sem instrumentação),44,9.510087023954839
+responder_baseline (sem instrumentação),45,10.880102985538542
+responder_baseline (sem instrumentação),46,11.266549990978092
+responder_baseline (sem instrumentação),47,10.042210982646793
+responder_baseline (sem instrumentação),48,10.660492000170052
+responder_baseline (sem instrumentação),49,14.304764976259321
+responder_baseline (sem instrumentação),50,11.063162994105369
+responder_baseline (sem instrumentação),51,14.218627009540796
+responder_baseline (sem instrumentação),52,8.275155036244541
+responder_baseline (sem instrumentação),53,12.150201015174389
+responder_baseline (sem instrumentação),54,12.554063054267317
+responder_baseline (sem instrumentação),55,11.731260980013758
+responder_baseline (sem instrumentação),56,10.907105985097587
+responder_baseline (sem instrumentação),57,10.375686979386955
+responder_baseline (sem instrumentação),58,9.85325698275119
+responder_baseline (sem instrumentação),59,10.142314014956355
+responder_baseline (sem instrumentação),60,12.602549977600574
+responder_baseline (sem instrumentação),61,12.3673600028269
+responder_baseline (sem instrumentação),62,9.352689958177507
+responder_baseline (sem instrumentação),63,8.244109980296344
+responder_baseline (sem instrumentação),64,10.367560025770217
+responder_baseline (sem instrumentação),65,10.172832000534981
+responder_baseline (sem instrumentação),66,8.006040996406227
+responder_baseline (sem instrumentação),67,10.180846962612122
+responder_baseline (sem instrumentação),68,7.174961967393756
+responder_baseline (sem instrumentação),69,9.473861020524055
+responder_baseline (sem instrumentação),70,7.434748986270279
+responder_baseline (sem instrumentação),71,11.34056196315214
+responder_baseline (sem instrumentação),72,10.088015988003463
+responder_baseline (sem instrumentação),73,7.400672999210656
+responder_baseline (sem instrumentação),74,10.108280985150486
+responder_baseline (sem instrumentação),75,10.904239024966955
+responder_baseline (sem instrumentação),76,9.949212020728737
+responder_baseline (sem instrumentação),77,10.11989900143817
+responder_baseline (sem instrumentação),78,7.537769968621433
+responder_baseline (sem instrumentação),79,7.235775992739946
+responder_baseline (sem instrumentação),80,10.824678000062704
+responder_baseline (sem instrumentação),81,7.2108060121536255
+responder_baseline (sem instrumentação),82,7.299269025679678
+responder_baseline (sem instrumentação),83,6.6796939936466515
+responder_baseline (sem instrumentação),84,9.468715987168252
+responder_baseline (sem instrumentação),85,8.05872300406918
+responder_baseline (sem instrumentação),86,8.244980010204017
+responder_baseline (sem instrumentação),87,8.805714023765177
+responder_baseline (sem instrumentação),88,9.623601043131202
+responder_baseline (sem instrumentação),89,10.222252982202917
+responder_baseline (sem instrumentação),90,7.023285026662052
+responder_baseline (sem instrumentação),91,10.653287987224758
+responder_baseline (sem instrumentação),92,12.838030001148582
+responder_baseline (sem instrumentação),93,12.813541979994625
+responder_baseline (sem instrumentação),94,13.072102039586753
+responder_baseline (sem instrumentação),95,12.662861030548811
+responder_baseline (sem instrumentação),96,13.368876010645181
+responder_baseline (sem instrumentação),97,12.798195006325841
+responder_baseline (sem instrumentação),98,12.603659008163959
+responder_baseline (sem instrumentação),99,13.036595017183572

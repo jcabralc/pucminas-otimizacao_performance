@@ -1,0 +1,40 @@
+{
+  "args": {
+    "threads": 4,
+    "n": 100,
+    "aquecimento": 10
+  },
+  "f1_teste": 0.9139642636301879,
+  "f1_verificacao": 0.9133268891501687,
+  "artefato_mb": 94.446719,
+  "correlacao_comprimento_latencia": 0.16489302408695394,
+  "comprimento_exemplo": 2174,
+  "repetido": {
+    "nome": "baseline · chamado repetido",
+    "p50": 18.28400100930594,
+    "p95": 43.29584205697754,
+    "p99": 67.09386616945274,
+    "cv": 52.99745022165511,
+    "n": 100,
+    "aquecimento": 10,
+    "throughput_req_s": 54.69262441470189,
+    "replicas_pico": 8,
+    "custo_mensal_usd": 560.64,
+    "custo_por_1k_usd": 0.00048757336024815833
+  },
+  "variado": {
+    "nome": "baseline · chamados variados",
+    "p50": 25.581643014447764,
+    "p95": 60.93621545296627,
+    "p99": 73.04105402552524,
+    "cv": 50.93090567232789,
+    "n": 100,
+    "aquecimento": 10,
+    "throughput_req_s": 39.09053063695828,
+    "replicas_pico": 11,
+    "custo_mensal_usd": 770.88,
+    "custo_por_1k_usd": 0.0006821771470519404
+  },
+  "ganho_necessario_p95": 15.234053863241568,
+  "ganho_necessario_throughput": 10.232657205779105
+}

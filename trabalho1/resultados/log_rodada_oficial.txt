@@ -1,0 +1,242 @@
+######## 01_baseline 2026-12-06T16:11:26-03:00
+====================================================================== 
+FICHA DE AMBIENTE
+======================================================================
+onde                   máquina própria (confirme)
+cpu                    Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+nucleos_logicos        8
+ram                    3.7 GB
+l3                     8192K
+simd                   SSE42 AVX F16C FMA3 AVX2 AVX512F
+sistema                Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+python                 3.14.4
+nucleos_fisicos        4
+freq_mhz               1498
+energia                na bateria
+cpu_ocupada_pct        0.0
+torch                  2.15.0+cpu
+numpy                  2.5.4
+numba                  não instalado
+onnx                   1.23.2
+onnxruntime            1.31.1
+psutil                 7.2.2
+threads_torch          4
+threads_interop_torch  4
+threads_torch_configurado 4
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.0 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+
+====================================================================== 
+BASELINE (responder_baseline, um chamado por vez)
+======================================================================
+baseline · chamado repetido        p50=   12.95 ms  p95=   15.47 ms  p99=   16.54 ms  CV= 15.2%  n=100
+baseline · chamados variados       p50=   10.25 ms  p95=   16.42 ms  p99=   21.72 ms  CV= 28.8%  n=100
+[gravado] resultados/amostras_baseline.csv
+
+chamados variados: 976..2538 caracteres (exemplo repetido: 2174); correlação comprimento x latência = +0.57
+
+macro-F1 do baseline: teste (800) = 0.9140 · verificação (4000) = 0.9133
+artefato em disco (state_dict fp32): 94.4 MB
+
+--- contrato com o p95 do chamado repetido (throughput 1 réplica = 1000/p50 = 77 req/s)
+dimensão                           medido              alvo  veredito
+-----------------------------------------------------------------------
+p95 fim a fim                    15.47 ms         ≤ 4.00 ms  VIOLA
+throughput (1 réplica)           77 req/s       ≥ 400 req/s  VIOLA
+artefato em disco                94.45 MB        ≤ 30.00 MB  VIOLA
+queda de macro-F1               0.00 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (6 réplicas)         US$ 420         ≤ US$ 150  VIOLA
+
+--- contrato com o p95 do chamado variado (throughput 1 réplica = 1000/p50 = 98 req/s)
+dimensão                           medido              alvo  veredito
+-----------------------------------------------------------------------
+p95 fim a fim                    16.42 ms         ≤ 4.00 ms  VIOLA
+throughput (1 réplica)           98 req/s       ≥ 400 req/s  VIOLA
+artefato em disco                94.45 MB        ≤ 30.00 MB  VIOLA
+queda de macro-F1               0.00 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (5 réplicas)         US$ 350         ≤ US$ 150  VIOLA
+
+Para cumprir o contrato o serviço precisa ficar ~4.1x mais rápido no p95 e ~4.1x no throughput.
+[gravado] resultados/ficha_ambiente.json
+[gravado] resultados/baseline_resumo.json
+######## 02_profiling 2026-12-06T16:11:44-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.0 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+
+====================================================================== 
+A. CRONÔMETRO DENTRO DO SERVIÇO (chamados variados)
+======================================================================
+pré-processamento (preprocess_lento)     p50=    6.12 ms  p95=   10.27 ms  p99=   13.85 ms  CV= 35.4%  n=100
+conversão lista -> tensor                p50=    0.26 ms  p95=    0.41 ms  p99=    0.45 ms  CV= 27.3%  n=100
+modelo (modo treino, com grafo)          p50=    4.39 ms  p95=    6.37 ms  p99=    9.99 ms  CV= 27.2%  n=100
+pós-processamento (argmax/item)          p50=    0.03 ms  p95=    0.05 ms  p99=    0.07 ms  CV= 30.4%  n=100
+fim a fim (soma das etapas)              p50=   10.74 ms  p95=   17.14 ms  p99=   22.67 ms  CV= 29.0%  n=100
+responder_baseline (controle)            p50=   10.42 ms  p95=   15.86 ms  p99=   18.31 ms  CV= 25.5%  n=100
+[gravado] resultados/amostras_componentes.csv
+
+Componente                                p50 (ms)  média (ms)  Fração p  Teto 1/(1-p)
+--------------------------------------------------------------------------------------
+pré-processamento (preprocess_lento)          6.12        6.60     56.7%         2.31x
+conversão lista -> tensor                     0.26        0.26      2.2%         1.02x
+modelo (modo treino, com grafo)               4.39        4.75     40.8%         1.69x
+pós-processamento (argmax/item)               0.03        0.03      0.3%         1.00x
+TOTAL (fim a fim)                            10.74       11.64      100%
+
+controle sem instrumentação: p50 10.42 ms (-3.0% frente à soma das etapas)
+
+Ganho necessário para o p95 caber em 4.0 ms: ~4.0x.
+  - otimizar SÓ 'pré-processamento (preprocess_lento)' (mesmo infinitamente) não basta: teto 2.31x
+  - otimizar SÓ 'conversão lista -> tensor' (mesmo infinitamente) não basta: teto 1.02x
+  - otimizar SÓ 'modelo (modo treino, com grafo)' (mesmo infinitamente) não basta: teto 1.69x
+  - otimizar SÓ 'pós-processamento (argmax/item)' (mesmo infinitamente) não basta: teto 1.00x
+  - pré-processamento + modelo juntos: 97% do tempo, teto 40.0x
+
+====================================================================== 
+B. cProfile sobre responder_baseline (50 chamados variados)
+======================================================================
+ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.294    0.006    0.571    0.011 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:173(preprocess_lento)
+      200    0.204    0.001    0.204    0.001 {built-in method torch._C._nn.linear}
+   244995    0.119    0.000    0.119    0.000 {method 'hexdigest' of '_hashlib.HASH' objects}
+   244995    0.076    0.000    0.076    0.000 {built-in method _hashlib.openssl_md5}
+   244995    0.035    0.000    0.035    0.000 {method 'encode' of 'str' objects}
+       50    0.022    0.000    0.038    0.001 {built-in method builtins.sum}
+   204850    0.016    0.000    0.016    0.000 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:193(<genexpr>)
+       50    0.011    0.000    0.011    0.000 {built-in method torch.tensor}
+      100    0.006    0.000    0.006    0.000 {method 'sub' of 're.Pattern' objects}
+      150    0.004    0.000    0.004    0.000 {built-in method torch.relu}
+   450/50    0.002    0.000    0.215    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1791(_call_impl)
+    13191    0.002    0.000    0.002    0.000 {method 'append' of 'list' objects}
+      450    0.001    0.000    0.003    0.000 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1980(__setattr__)
+   450/50    0.001    0.000    0.215    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1783(_wrapped_call_impl)
+       50    0.001    0.000    0.214    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/container.py:254(forward)
+
+
+
+
+===== ordenado por cumtime =====
+         966427 function calls (964327 primitive calls) in 0.805 seconds
+
+   Ordered by: cumulative time
+   List reduced from 45 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.001    0.000    0.805    0.016 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:812(responder_baseline)
+       50    0.294    0.006    0.571    0.011 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:173(preprocess_lento)
+   450/50    0.001    0.000    0.215    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1783(_wrapped_call_impl)
+   450/50    0.002    0.000    0.215    0.004 /home/jcabr/.deep-learning-venv/lib/python
+
+família (tottime agregado)                                       s   fração
+md5 (openssl_md5 + hexdigest)                                0.195    24.2%
+str.encode                                                   0.035     4.3%
+corpo de preprocess_lento (laço, int(hex,16), regex...)      0.294    36.6%
+torch (forward, tensor, autograd)                            0.231    28.7%
+outros                                                       0.049     6.1%
+
+sobrecusto do cProfile no serviço: 1.3x (por isso a LATÊNCIA vem do cronômetro, e o profiler só diz ONDE)
+
+====================================================================== 
+C. torch.profiler: modelo em modo treino (como no baseline)
+======================================================================
+----------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------
+                  Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg       CPU Mem  Self CPU Mem
+----------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------
+           aten::addmm        96.57%      74.951ms        97.24%      75.470ms     943.381us     600.31 KB     600.31 KB
+       aten::clamp_min         0.83%     645.351us         0.83%     645.351us      10.756us     600.00 KB     600.00 KB
+            aten::relu         0.67%     517.707us         1.50%       1.163ms      19.384us     600.00 KB           0 B
+               aten::t         0.52%     401.637us         0.88%     681.463us       8.518us           0 B           0 B
+          aten::linear         0.38%     297.107us        98.50%      76.449ms     955.613us     600.31 KB           0 B
+           aten::copy_         0.34%     260.459us         0.34%     260.459us       3.256us           0 B           0 B
+      aten::as_strided         0.24%     185.924us         0.24%     185.924us       1.162us           0 B           0 B
+          aten::expand         0.22%     171.712us         0.29%     225.067us       2.813us           0 B           0 B
+       aten::transpose         0.19%     147.257us         0.36%     279.826us       3.498us           0 B           0 B
+    aten::resolve_conj         0.04%      34.072us         0.04%      34.072us       0.213us           0 B           0 B
+----------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------
+Self CPU time total: 77.612ms
+
+modelo: 23.6 M parâmetros, 94 MB lidos por chamada -> 21.5 GB/s efetivos, 10.8 GFLOP/s (~0.5 FLOP/byte: limitado por memória)
+[gravado] resultados/componentes_amdahl.json
+######## 03_verificacao 2026-12-06T16:11:56-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+preprocess_rapido == preprocess_lento em 50 chamados (atol=1e-6): True
+modelo em eval+no_grad prevê o mesmo que em modo treino (50 chamados): True
+
+medindo (intercalado, chamados variados)...
+baseline                             p50=   10.37 ms  p95=   13.73 ms  p99=   14.04 ms  CV= 17.8%  n=100
+só preprocess_lento                  p50=    4.77 ms  p95=    6.13 ms  p99=    6.74 ms  CV= 21.5%  n=100
+só preprocess_rapido                 p50=    0.96 ms  p95=    1.25 ms  p99=    1.46 ms  CV= 22.5%  n=100
+só modelo (treino)                   p50=    4.18 ms  p95=    5.40 ms  p99=    6.65 ms  CV= 13.0%  n=100
+só modelo (eval+no_grad)             p50=    4.04 ms  p95=    4.70 ms  p99=    6.27 ms  CV= 11.5%  n=100
+REMOVIDO pré-proc. (vetor pronto)    p50=    4.14 ms  p95=    5.33 ms  p99=    5.82 ms  CV= 11.4%  n=100
+SUBST. pré-proc. -> rápido           p50=    5.54 ms  p95=    6.41 ms  p99=    6.90 ms  CV=  8.5%  n=100
+SUBST. modelo -> eval+no_grad        p50=   10.02 ms  p95=   13.71 ms  p99=   14.53 ms  CV= 18.3%  n=100
+
+frações testadas (origem: etapa 2 (cronômetro dentro do serviço)): pré-processamento 56.7%, modelo 40.8%
+
+experimento                           previsto    medido    erro  base da previsão
+----------------------------------------------------------------------------------------------------
+REMOVIDO pré-proc. (vetor pronto)        4.49      4.14   -8.0%  T·(1-p), p_pre=56.7%
+SUBST. pré-proc. -> rápido               5.67      5.54   -2.3%  Amdahl com p_pre=56.7%, s=5.0x
+SUBST. modelo -> eval+no_grad           10.23     10.02   -2.0%  Amdahl com p_mod=40.8%, s=1.04x
+
+ganho observado ao REMOVER o pré-processamento: 2.51x (teto de Amdahl previsto: 2.31x)
+
+INTERFERÊNCIA: tempo SÓ do modelo, conforme o que roda imediatamente antes
+modelo após nada (modelo em sequência)           p50=    3.95 ms  p95=    5.09 ms  p99=    5.98 ms  CV= 14.3%  n=100
+modelo após time.sleep (CPU ociosa)              p50=    4.11 ms  p95=    5.20 ms  p99=    5.82 ms  CV= 10.7%  n=100
+modelo após laço Python ocupado, sem alocar      p50=    4.24 ms  p95=    5.08 ms  p99=    5.16 ms  CV=  8.4%  n=100
+modelo após preprocess_lento                     p50=    4.32 ms  p95=    5.57 ms  p99=    6.36 ms  CV= 12.6%  n=100
+
+py-spy encontrado: amostrando o serviço de fora do processo...
+componente (py-spy)                   amostras   fração
+pré-processamento                         3111    68.6%
+modelo/torch                              1265    27.9%
+outros (conversão, argmax...)              156     3.4%
+
+linhas mais amostradas dentro do pré-processamento:
+   45.9%  preprocess_lento (tartaruga.py:191)
+    5.2%  preprocess_lento (tartaruga.py:190)
+    5.1%  preprocess_lento (tartaruga.py:181)
+    4.7%  preprocess_lento (tartaruga.py:192)
+    1.7%  preprocess_lento (tartaruga.py:195)
+
+Amostrador de relógio de parede (SIGALRM, 1 ms, ponderado pelo tempo):
+  pré-processamento                      0.85 s   52.4%
+  modelo/torch                           0.72 s   44.7%
+  outros (conversão, argmax...)          0.05 s    2.8%
+  linhas mais amostradas no pré-processamento:
+     42.1%  preprocess_lento:191     h = int(hashlib.md5(gram.encode()).hexdigest(), 16)  # (4) md5 por n-g
+      3.8%  preprocess_lento:192     vet[h % HASH_DIM] += 1.0
+      2.4%  preprocess_lento:182     filtradas.append(p)
+      2.1%  <genexpr>:193            
+      0.7%  preprocess_lento:195     vet = [v / norma for v in vet]
+
+fração do pré-processamento: cronômetro 56.7% x amostrador interno 52.4% -> diferença de 4.2 p.p.
+
+fração do pré-processamento: cronômetro 56.7% x py-spy 68.6% -> diferença de 12.0 p.p.
+[gravado] resultados/verificacao.json
+######## 04_hipotese_ia 2026-12-06T16:13:30-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+medir(), mesmo chamado             p50=   11.74 ms  p95=   15.18 ms  p99=   15.77 ms  CV= 18.2%  n=100
+timeit (média de 100): 13.72 ms | média das amostras do medir 12.77 | p50 11.74 | p95 15.18
+O contrato é em p95: a média não responde à pergunta do contrato.
+
+afirmação                                                                         previsão    medido  veredito
+----------------------------------------------------------------------------------------------------------------
+H1 pré-processamento é o maior componente, entre 40% e 60% do fim a fim        40.0%–60.0%     56.7%  CONFIRMADA
+H2 modelo fica entre 25% e 45% do fim a fim                                    25.0%–45.0%     40.8%  CONFIRMADA
+H3 conversão lista->tensor custa entre 3% e 10% do fim a fim                    3.0%–10.0%      2.2%  REFUTADA
+H4 média do timeit fica entre o p50 e o p95                                11.74 ms–15.18 ms  13.72 ms  CONFIRMADA
+H5 linha do md5 responde por > 60% do pré-processamento (amostragem)          60.0%–100.0%     80.3%  CONFIRMADA
+[gravado] resultados/hipotese_ia.json
+######## fim 2026-12-06T16:13:40-03:00

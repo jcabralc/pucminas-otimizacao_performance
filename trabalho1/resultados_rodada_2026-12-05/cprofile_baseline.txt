@@ -1,0 +1,49 @@
+         966427 function calls (964327 primitive calls) in 0.756 seconds
+
+   Ordered by: internal time
+   List reduced from 45 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.276    0.006    0.528    0.011 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:173(preprocess_lento)
+      200    0.200    0.001    0.200    0.001 {built-in method torch._C._nn.linear}
+   244995    0.106    0.000    0.106    0.000 {method 'hexdigest' of '_hashlib.HASH' objects}
+   244995    0.067    0.000    0.067    0.000 {built-in method _hashlib.openssl_md5}
+   244995    0.034    0.000    0.034    0.000 {method 'encode' of 'str' objects}
+       50    0.021    0.000    0.036    0.001 {built-in method builtins.sum}
+   204850    0.015    0.000    0.015    0.000 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:193(<genexpr>)
+       50    0.011    0.000    0.011    0.000 {built-in method torch.tensor}
+      100    0.006    0.000    0.006    0.000 {method 'sub' of 're.Pattern' objects}
+      150    0.004    0.000    0.004    0.000 {built-in method torch.relu}
+    13191    0.002    0.000    0.002    0.000 {method 'append' of 'list' objects}
+   450/50    0.002    0.000    0.210    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1791(_call_impl)
+      450    0.001    0.000    0.003    0.000 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1980(__setattr__)
+       50    0.001    0.000    0.209    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/container.py:254(forward)
+   450/50    0.001    0.000    0.210    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1783(_wrapped_call_impl)
+
+
+
+
+===== ordenado por cumtime =====
+         966427 function calls (964327 primitive calls) in 0.756 seconds
+
+   Ordered by: cumulative time
+   List reduced from 45 to 15 due to restriction <15>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+       50    0.001    0.000    0.756    0.015 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:812(responder_baseline)
+       50    0.276    0.006    0.528    0.011 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:173(preprocess_lento)
+   450/50    0.001    0.000    0.210    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1783(_wrapped_call_impl)
+   450/50    0.002    0.000    0.210    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/module.py:1791(_call_impl)
+       50    0.000    0.000    0.210    0.004 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:417(forward)
+       50    0.001    0.000    0.209    0.004 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/container.py:254(forward)
+      200    0.000    0.000    0.201    0.001 /home/jcabr/.deep-learning-venv/lib/python3.14/site-packages/torch/nn/modules/linear.py:130(forward)
+      200    0.200    0.001    0.200    0.001 {built-in method torch._C._nn.linear}
+   244995    0.106    0.000    0.106    0.000 {method 'hexdigest' of '_hashlib.HASH' objects}
+   244995    0.067    0.000    0.067    0.000 {built-in method _hashlib.openssl_md5}
+       50    0.021    0.000    0.036    0.001 {built-in method builtins.sum}
+   244995    0.034    0.000    0.034    0.000 {method 'encode' of 'str' objects}
+   204850    0.015    0.000    0.015    0.000 /mnt/c/git/pucminas-otimizacao_performance/tartaruga_e_apoio/tartaruga.py:193(<genexpr>)
+       50    0.011    0.000    0.011    0.000 {built-in method torch.tensor}
+      100    0.006    0.000    0.006    0.000 {method 'sub' of 're.Pattern' objects}
+
+

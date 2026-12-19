@@ -1,0 +1,72 @@
+[
+  {
+    "previsao": "P1a ganho do int8 no modelo",
+    "faixa": "2.5 a 4.0",
+    "unidade": "x",
+    "medido": 3.057705175818429,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P1b p50 do modelo int8",
+    "faixa": "1.1 a 1.7",
+    "unidade": "ms",
+    "medido": 1.1283129999810626,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P2 arquivo int8",
+    "faixa": "23.5 a 24.5",
+    "unidade": "MB",
+    "medido": 23.764977,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P3a queda de F1 do int8",
+    "faixa": "-0.2 a 0.3",
+    "unidade": "p.p.",
+    "medido": 0.0010676843980705897,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P3b limite superior do IC do int8",
+    "faixa": "até 0.5",
+    "unidade": "p.p.",
+    "medido": 0.12421171728502815,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P4 ONNX Runtime fp32 sobre PyTorch fp32",
+    "faixa": "0.9 a 1.2",
+    "unidade": "x",
+    "medido": 0.9515280498206932,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P5 ONNX Runtime int8 sobre PyTorch int8",
+    "faixa": "0.9 a 1.4",
+    "unidade": "x",
+    "medido": 1.0450153490417673,
+    "veredito": "confirmada"
+  },
+  {
+    "previsao": "P6 queda de F1 da destilação",
+    "faixa": "-0.3 a 1.0",
+    "unidade": "p.p.",
+    "medido": 2.095544310393471,
+    "veredito": "refutada"
+  },
+  {
+    "previsao": "P7a p50 fim a fim, int8 + pré rápido",
+    "faixa": "2.2 a 2.9",
+    "unidade": "ms",
+    "medido": 2.1579924999741706,
+    "veredito": "refutada"
+  },
+  {
+    "previsao": "P7b p95 fim a fim, int8 + pré rápido",
+    "faixa": "3.3 a 4.6",
+    "unidade": "ms",
+    "medido": 2.962872000017569,
+    "veredito": "refutada"
+  }
+]

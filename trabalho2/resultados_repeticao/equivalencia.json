@@ -1,0 +1,41 @@
+{
+  "atol": 0.0001,
+  "rtol": 0.0,
+  "n": 4000,
+  "onnx": "1.23.2",
+  "onnxruntime": "1.31.1",
+  "opset": 17,
+  "threads": 2,
+  "variantes": {
+    "ort_fp32": {
+      "allclose": true,
+      "dif_max": 1.430511474609375e-06,
+      "dif_media": 1.5670279651658348e-07,
+      "alteradas": 0,
+      "disco_mb": 94.44471
+    },
+    "ort_int8": {
+      "allclose": false,
+      "dif_max": 0.13565826416015625,
+      "dif_media": 0.01713891141116619,
+      "alteradas": 5,
+      "disco_mb": 23.677841
+    },
+    "int8": {
+      "allclose": false,
+      "dif_max": 0.26108884811401367,
+      "dif_media": 0.03747343271970749,
+      "alteradas": 7,
+      "disco_mb": 23.764977
+    }
+  },
+  "ort_int8_x_torch_int8_alteradas": 6,
+  "nos_int8": [
+    "Add",
+    "Cast",
+    "DynamicQuantizeLinear",
+    "MatMulInteger",
+    "Mul",
+    "Relu"
+  ]
+}

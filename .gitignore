@@ -20,10 +20,14 @@ CLAUDE.md
 .claude/
 docs/*
 !docs/trabalho1-hipotese-ia.md
+!docs/trabalho2-hipotese-ia.md
+!docs/trabalho2-orcamento.md
 trabalho1/gerar_relatorio.py
+trabalho2/gerar_relatorio.py
 
 # relatório (entregue à parte) e arquivos temporários do Word
 *.docx
+*.pdf
 ~$*
 ~WRL*.tmp
 

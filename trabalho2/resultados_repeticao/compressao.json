@@ -1,0 +1,17 @@
+{
+  "motor_quantizado": "x86",
+  "tempo_destilacao_s": 5.261366850000002,
+  "parametros": {
+    "fp32": 23610884,
+    "int8": 23610884,
+    "poda50_int8": 8528644,
+    "aluno512": 2625028
+  },
+  "poda50_fp32_mb": 34.117773,
+  "disco_mb": {
+    "fp32": 94.448547,
+    "int8": 23.764977,
+    "poda50_int8": 8.610763,
+    "aluno512": 10.505627
+  }
+}

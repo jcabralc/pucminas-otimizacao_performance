@@ -5,7 +5,8 @@ usado como estudo de caso (texto do chamado → prioridade P1 a P4, em CPU).
 
 - `tartaruga_e_apoio/`: código fornecido pelo professor (não foi alterado)
 - `trabalho1/`: Trabalho 1, diagnóstico de performance
-- `docs/trabalho1-hipotese-ia.md`: registro da hipótese da IA, feito antes das medições
+- `trabalho2/`: Trabalho 2, intervenções no modelo
+- `docs/`: orçamento de qualidade e hipóteses da IA, registrados antes das medições
 
 ## Trabalho 1: diagnóstico
 
@@ -46,3 +47,33 @@ sozinha, por exemplo `python 01_baseline.py --threads 4`. Todas aceitam
 `trabalho1/requirements-freeze.txt`.
 
 No Windows os scripts rodam, mas sem o amostrador por SIGALRM.
+
+## Trabalho 2: intervenções no modelo
+
+O alvo agora é uma máquina de 2 vCPU e 4 GB. A melhor variante foi a poda de
+50% dos neurônios + int8, com o pré-processamento rápido: p95 de ~2,3 ms,
+~650 req/s e arquivo de 8,6 MB. A qualidade ficou dentro do orçamento (queda
+de no máximo 0,05 p.p. no limite do IC de 95%).
+
+| Arquivo | O que faz |
+|---|---|
+| `01_baseline.py` | baseline com 2 threads e nova ficha de ambiente |
+| `02_compressao.py` | int8, poda estruturada + int8 e destilação |
+| `03_motor.py` | exportação para ONNX, int8 no ONNX Runtime e equivalência |
+| `04_memoria.py`, `memoria_variante.py` | memória, um processo por variante |
+| `05_ganho.py` | latência intercalada, só do modelo e fim a fim |
+| `06_qualidade.py` | bootstrap pareado, McNemar, F1 por classe e contrato |
+| `07_hipotese_ia.py` | previsões da IA contra a medição |
+| `resultados/` | rodada oficial (19/12/2026) |
+| `resultados_validacao/`, `resultados_repeticao/` | as outras duas rodadas completas |
+
+Para reproduzir, com o mesmo ambiente do Trabalho 1:
+
+```bash
+cd trabalho2
+bash rodar_tudo.sh
+```
+
+O script usa o modelo fp32 de `trabalho1/artefatos/` (treina se não existir) e
+prende o processo às CPUs 2 e 3. Para usar outras: `CPUS=0,1 bash rodar_tudo.sh`.
+Precisa de Linux ou WSL.

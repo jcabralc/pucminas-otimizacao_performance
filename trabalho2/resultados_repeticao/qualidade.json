@@ -1,0 +1,265 @@
+{
+  "n": 4000,
+  "por_classe_ref": [
+    0.9195171026156942,
+    0.9008919722497523,
+    0.9284332688588007,
+    0.9044652128764278
+  ],
+  "variantes": {
+    "int8": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.12 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.0010676843980705897,
+      "ic_inf_pp": -0.12322546019574471,
+      "ic_sup_pp": 0.12421171728502815,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 3,
+        "so_novo_acerta": 3,
+        "p_valor": 1.0
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.913316212306188,
+      "alteradas": 7,
+      "por_classe": [
+        0.9190548014077425,
+        0.9007936507936508,
+        0.9289511841469309,
+        0.9044652128764278
+      ]
+    },
+    "poda50_int8": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.04917692820882724,
+      "ic_inf_pp": -0.15083565681242778,
+      "ic_sup_pp": 0.051274775389658356,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 1,
+        "so_novo_acerta": 3,
+        "p_valor": 0.625
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.913818658432257,
+      "alteradas": 5,
+      "por_classe": [
+        0.9190548014077425,
+        0.9017857142857143,
+        0.9294003868471954,
+        0.9050337311883757
+      ]
+    },
+    "aluno512": {
+      "conclusao": "FORA",
+      "frase": "FORA do orçamento: com 95% de confiança, a queda de F1 passa de 1.56 p.p. (orçamento: 1.00).",
+      "queda_pp": 2.095544310393471,
+      "ic_inf_pp": 1.559298581276861,
+      "ic_sup_pp": 2.6615714026639794,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 105,
+        "so_novo_acerta": 22,
+        "p_valor": 3.66344640232477e-14
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.892371446046234,
+      "alteradas": 135,
+      "por_classe": [
+        0.8950770760815515,
+        0.8773678963110668,
+        0.9205426356589147,
+        0.8764981761334029
+      ]
+    },
+    "ort_fp32": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.00 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.0,
+      "ic_inf_pp": 0.0,
+      "ic_sup_pp": 0.0,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 0,
+        "so_novo_acerta": 0,
+        "p_valor": 1.0
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9133268891501687,
+      "alteradas": 0,
+      "por_classe": [
+        0.9195171026156942,
+        0.9008919722497523,
+        0.9284332688588007,
+        0.9044652128764278
+      ]
+    },
+    "ort_int8": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.13 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.02605788139784515,
+      "ic_inf_pp": -0.07613954540908822,
+      "ic_sup_pp": 0.12766811849224066,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 3,
+        "so_novo_acerta": 2,
+        "p_valor": 1.0
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9130663103361902,
+      "alteradas": 5,
+      "por_classe": [
+        0.9189733266230499,
+        0.9007936507936508,
+        0.9285024154589372,
+        0.903995848469123
+      ]
+    }
+  },
+  "ajuste_fino": {
+    "semente_0": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo -0.08 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.5299923098490478,
+      "ic_inf_pp": -1.002241079824169,
+      "ic_sup_pp": -0.08190815608908765,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 32,
+        "so_novo_acerta": 53,
+        "p_valor": 0.02945636178577888
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9186268122486592,
+      "alteradas": 93,
+      "por_classe": [
+        0.9193790686029043,
+        0.9115089514066497,
+        0.9317073170731708,
+        0.9119119119119119
+      ]
+    },
+    "semente_1": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.19 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.30805494279844137,
+      "ic_inf_pp": -0.7985183269480838,
+      "ic_sup_pp": 0.18782313909944542,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 42,
+        "so_novo_acerta": 54,
+        "p_valor": 0.26146943628638786
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9164074385781531,
+      "alteradas": 104,
+      "por_classe": [
+        0.9151180311401306,
+        0.9116896375701888,
+        0.9295499021526419,
+        0.909272183449651
+      ]
+    },
+    "semente_2": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.35 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.1517191221444225,
+      "ic_inf_pp": -0.6749613028896339,
+      "ic_sup_pp": 0.352793618319679,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 50,
+        "so_novo_acerta": 56,
+        "p_valor": 0.6274309770786334
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9148440803716129,
+      "alteradas": 120,
+      "por_classe": [
+        0.9150390625,
+        0.9084362139917695,
+        0.9253152279340446,
+        0.9105858170606372
+      ]
+    },
+    "semente_3": {
+      "conclusao": "INCONCLUSIVO",
+      "frase": "INCONCLUSIVO: o IC de 95% da queda (0.80 a 1.60 p.p.) cruza o orçamento de 1.00.",
+      "queda_pp": 1.2036174443642356,
+      "ic_inf_pp": 0.802976424945126,
+      "ic_sup_pp": 1.6012908272504265,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 56,
+        "so_novo_acerta": 8,
+        "p_valor": 5.562672242319724e-10
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9012907147065263,
+      "alteradas": 74,
+      "por_classe": [
+        0.9099236641221374,
+        0.8865979381443299,
+        0.9163498098859315,
+        0.8922914466737064
+      ]
+    },
+    "semente_4": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.45 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.12151958489372561,
+      "ic_inf_pp": -0.19159822789141398,
+      "ic_sup_pp": 0.4502356894395755,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 23,
+        "so_novo_acerta": 18,
+        "p_valor": 0.5327092552361137
+      },
+      "f1_ref": 0.9133268891501687,
+      "f1": 0.9121116933012314,
+      "alteradas": 46,
+      "por_classe": [
+        0.9137931034482759,
+        0.9025844930417495,
+        0.9280855199222546,
+        0.9039836567926456
+      ]
+    }
+  },
+  "contrato": {
+    "fp32": {
+      "cumpre": false,
+      "custo_mensal_usd": 140.16,
+      "replicas": 2
+    },
+    "int8": {
+      "cumpre": true,
+      "custo_mensal_usd": 70.08,
+      "replicas": 1
+    },
+    "poda50_int8": {
+      "cumpre": true,
+      "custo_mensal_usd": 70.08,
+      "replicas": 1
+    },
+    "aluno512": {
+      "cumpre": false,
+      "custo_mensal_usd": 70.08,
+      "replicas": 1
+    },
+    "ort_fp32": {
+      "cumpre": false,
+      "custo_mensal_usd": 140.16,
+      "replicas": 2
+    },
+    "ort_int8": {
+      "cumpre": true,
+      "custo_mensal_usd": 70.08,
+      "replicas": 1
+    }
+  }
+}

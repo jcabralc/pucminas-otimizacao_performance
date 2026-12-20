@@ -1,0 +1,129 @@
+{
+  "contrato": {
+    "t2": {
+      "capacidade": 595.0,
+      "com_folga": 416.5,
+      "replicas": 4,
+      "custo": 280.32,
+      "utilizacao_a_800": 1.3445378151260505,
+      "p95_a_800": 2466.635154307369,
+      "cumpre": false,
+      "latencia_ok": false,
+      "folga_ok": false
+    },
+    "1p2t": {
+      "capacidade": 1441.25,
+      "com_folga": 1008.8749999999999,
+      "replicas": 2,
+      "custo": 140.16,
+      "utilizacao_a_800": 0.5550737207285342,
+      "p95_a_800": 6.585380857700329,
+      "cumpre": false,
+      "latencia_ok": false,
+      "folga_ok": true
+    },
+    "2p1t": {
+      "capacidade": 1780.25,
+      "com_folga": 1246.175,
+      "replicas": 2,
+      "custo": 140.16,
+      "utilizacao_a_800": 0.4493750877685718,
+      "p95_a_800": 4.322926296708829,
+      "cumpre": false,
+      "latencia_ok": false,
+      "folga_ok": true
+    },
+    "microlote": {
+      "capacidade": 5362.75,
+      "com_folga": 3753.9249999999997,
+      "replicas": 1,
+      "custo": 70.08,
+      "utilizacao_a_800": 0.14917719453638525,
+      "p95_a_800": 2.8216406283263495,
+      "cumpre": true,
+      "latencia_ok": true,
+      "folga_ok": true
+    }
+  },
+  "escolhida": "microlote",
+  "queda_pior_caso_pp": 0.18186285142209377,
+  "hipotese": [
+    {
+      "item": "Capacidade, 1 processo e 2 threads (req/s)",
+      "min": 1050,
+      "max": 1350,
+      "medido": 1441.25,
+      "veredito": "acima da faixa"
+    },
+    {
+      "item": "Capacidade, 2 processos e 1 thread (req/s)",
+      "min": 1050,
+      "max": 1550,
+      "medido": 1780.25,
+      "veredito": "acima da faixa"
+    },
+    {
+      "item": "Razão entre as duas",
+      "min": 0.9,
+      "max": 1.25,
+      "medido": 1.2352124891587164,
+      "veredito": "na faixa"
+    },
+    {
+      "item": "p95 a 800 req/s com 2 processos (ms)",
+      "min": 2.8,
+      "max": 4.8,
+      "medido": 4.322926296708829,
+      "veredito": "na faixa"
+    },
+    {
+      "item": "p99 a 800 req/s com 2 processos (ms)",
+      "min": 4,
+      "max": 8,
+      "medido": 9.551085593807299,
+      "veredito": "acima da faixa"
+    },
+    {
+      "item": "Maior lote em 4 ms, esperando encher",
+      "min": 2,
+      "max": 3,
+      "medido": 3,
+      "veredito": "na faixa"
+    },
+    {
+      "item": "Tempo do modelo com lote 4 / lote 1",
+      "min": 1.3,
+      "max": 2.2,
+      "medido": 1.2475900960021093,
+      "veredito": "abaixo da faixa"
+    },
+    {
+      "item": "Capacidade com microlote (req/s)",
+      "min": 1600,
+      "max": 2500,
+      "medido": 5362.75,
+      "veredito": "acima da faixa"
+    },
+    {
+      "item": "Microlote / 1 processo sem lote",
+      "min": 1.4,
+      "max": 2.0,
+      "medido": 3.7209019947961837,
+      "veredito": "acima da faixa"
+    },
+    {
+      "item": "p95 a 800 req/s com microlote (ms)",
+      "min": 1.7,
+      "max": 3.0,
+      "medido": 2.8216406283263495,
+      "veredito": "na faixa"
+    },
+    {
+      "item": "Lote médio do microlote a 800 req/s",
+      "min": 1,
+      "max": 2,
+      "medido": 1.6470217392524322,
+      "veredito": "na faixa"
+    }
+  ]
+}

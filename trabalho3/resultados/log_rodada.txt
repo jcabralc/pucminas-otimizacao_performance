@@ -1,0 +1,256 @@
+######## 01_ponto_de_partida 2026-12-19T19:13:50-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+pré compilado igual ao da bancada em 7200 textos: True
+pre_t2                     p50 1.014  p95 1.944  CV 57%  908 req/s
+pre_compilado              p50 0.035  p95 0.072  CV 43%  25110 req/s
+pre_compilado_sem_cache    p50 0.428  p95 0.691  CV 31%  2249 req/s
+modelo_1t                  p50 0.659  p95 1.313  CV 42%  1364 req/s
+modelo_2t                  p50 0.487  p95 0.837  CV 31%  1904 req/s
+fim_a_fim_t2               p50 1.800  p95 3.184  CV 38%  516 req/s
+fim_a_fim_compilado        p50 0.710  p95 1.159  CV 28%  1318 req/s
+
+capacidade mínima por réplica com a folga: 1143 req/s
+[gravado] resultados/ponto_de_partida.json
+onde                   máquina própria (confirme)
+cpu                    Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz
+nucleos_logicos        8
+ram                    3.7 GB
+l3                     8192K
+simd                   SSE42 AVX F16C FMA3 AVX2 AVX512F
+sistema                Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43
+python                 3.14.4
+nucleos_fisicos        4
+freq_mhz               1498
+energia                na tomada
+cpu_ocupada_pct        0.0
+torch                  2.15.0+cpu
+numpy                  2.5.4
+numba                  0.68.1
+onnx                   1.23.2
+onnxruntime            1.31.1
+psutil                 7.2.2
+threads_torch          2
+threads_interop_torch  2
+OMP_NUM_THREADS        2
+cpus_do_processo       [2, 3]
+[gravado] resultados/ficha_ambiente.json
+######## 02_curva_lote 2026-12-19T19:14:17-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.4 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+ lote      p50      p95  ms/item    req/s   espera  p95 fim
+    1     0.42     0.84    0.417     2398     0.00     0.92  cabe
+    2     0.43     0.79    0.216     4633     1.25     2.12  cabe
+    3     0.45     0.96    0.150     6668     2.50     3.53  cabe
+    4     0.53     0.98    0.134     7482     3.75     4.80  não cabe
+    6     0.53     0.92    0.088    11412     6.25     7.24  não cabe
+    8     0.54     0.92    0.068    14754     8.75     9.75  não cabe
+   16     0.79     1.31    0.049    20334    18.75    20.14  não cabe
+   32     1.23     2.17    0.038    26028    38.75    40.99  não cabe
+   64     2.17     4.27    0.034    29474    78.75    83.09  não cabe
+  128     4.36     7.49    0.034    29337   158.75   166.31  não cabe
+  256     8.63    14.15    0.034    29649   318.75   332.97  não cabe
+ganho de vazão ao dobrar: {1: '+93%', 2: '+61%', 4: '+97%', 8: '+38%', 16: '+28%', 32: '+13%', 64: '-0%', 128: '+1%'}
+joelho: lote 32 · ponto de operação esperando encher: lote 3
+[gravado] resultados/curva_lote.json
+######## 03_capacidade 2026-12-19T19:14:37-03:00
+0  2p1t       CPUs 2,3     1657 req/s  lote médio 1.0
+0  1p2t       CPUs 2,3     1323 req/s  lote médio 1.0
+0  t2         CPUs 2,3      572 req/s  lote médio 1.0
+0  2p1t       CPUs 0,2     1744 req/s  lote médio 1.0
+0  microlote  CPUs 2,3     5287 req/s  lote médio 8.0
+1  t2         CPUs 2,3      558 req/s  lote médio 1.0
+1  2p1t       CPUs 0,2     1702 req/s  lote médio 1.0
+1  microlote  CPUs 2,3     5414 req/s  lote médio 8.0
+1  2p1t       CPUs 2,3     1698 req/s  lote médio 1.0
+1  1p2t       CPUs 2,3     1510 req/s  lote médio 1.0
+2  microlote  CPUs 2,3     5320 req/s  lote médio 8.0
+2  2p1t       CPUs 0,2     1704 req/s  lote médio 1.0
+2  2p1t       CPUs 2,3     1698 req/s  lote médio 1.0
+2  1p2t       CPUs 2,3     1422 req/s  lote médio 1.0
+2  t2         CPUs 2,3      610 req/s  lote médio 1.0
+3  microlote  CPUs 2,3     5369 req/s  lote médio 8.0
+3  2p1t       CPUs 2,3     1602 req/s  lote médio 1.0
+3  1p2t       CPUs 2,3     1456 req/s  lote médio 1.0
+3  t2         CPUs 2,3      552 req/s  lote médio 1.0
+3  2p1t       CPUs 0,2     1636 req/s  lote médio 1.0
+4  t2         CPUs 2,3      546 req/s  lote médio 1.0
+4  2p1t       CPUs 0,2     1738 req/s  lote médio 1.0
+4  microlote  CPUs 2,3     5548 req/s  lote médio 8.0
+4  1p2t       CPUs 2,3     1444 req/s  lote médio 1.0
+4  2p1t       CPUs 2,3     1687 req/s  lote médio 1.0
+
+t2                 558 req/s  (546 a 610, CV 4%)
+2p1t_2nucleos     1704 req/s  (1636 a 1744, CV 2%)
+microlote         5369 req/s  (5287 a 5548, CV 2%)
+1p2t              1444 req/s  (1323 a 1510, CV 4%)
+2p1t              1687 req/s  (1602 a 1698, CV 2%)
+[gravado] resultados/capacidade.json
+######## 04_carga 2026-12-19T19:20:03-03:00
+0 2p1t         400  p50     2.09  p95     3.46  p99     5.02    403 req/s  gerador p99 0.49
+0 2p1t         800  p50     2.12  p95     4.26  p99     6.45    815 req/s  gerador p99 0.42
+0 2p1t        1200  p50     2.51  p95    12.90  p99    22.01   1197 req/s  gerador p99 0.36
+0 2p1t        1600  p50   113.17  p95   234.90  p99   251.76   1633 req/s  gerador p99 0.46
+0 t2           400  p50     3.85  p95    28.85  p99    74.05    402 req/s  gerador p99 0.29
+0 t2           800  p50  1490.90  p95  2263.03  p99  2325.20    591 req/s  gerador p99 0.25
+0 t2          1200  p50  4039.70  p95  6422.75  p99  6653.97    570 req/s  gerador p99 0.27
+0 t2          1600  p50  6369.03  p95 10092.69  p99 10435.67    583 req/s  gerador p99 0.25
+0 1p2t         400  p50     1.33  p95     2.40  p99     3.63    403 req/s  gerador p99 0.32
+0 1p2t         800  p50     1.62  p95     7.53  p99    40.56    815 req/s  gerador p99 0.31
+0 1p2t        1200  p50     2.69  p95    24.44  p99    41.78   1199 req/s  gerador p99 0.28
+0 1p2t        1600  p50   419.30  p95   793.11  p99   799.97   1429 req/s  gerador p99 0.24
+0 microlote    400  p50     1.39  p95     2.54  p99     3.99    403 req/s  gerador p99 0.32
+0 microlote    800  p50     1.42  p95     2.52  p99     4.26    816 req/s  gerador p99 0.31
+0 microlote   1200  p50     1.56  p95     3.63  p99    12.45   1201 req/s  gerador p99 0.32
+0 microlote   1600  p50     1.69  p95     3.34  p99     5.55   1609 req/s  gerador p99 0.47
+1 microlote    400  p50     1.36  p95     2.29  p99     3.16    408 req/s  gerador p99 0.32
+1 microlote    800  p50     1.44  p95     2.39  p99     3.43    784 req/s  gerador p99 0.30
+1 microlote   1200  p50     1.56  p95     2.99  p99     4.90   1204 req/s  gerador p99 0.32
+1 microlote   1600  p50     1.73  p95     4.02  p99    25.91   1567 req/s  gerador p99 1.59
+1 t2           400  p50     3.91  p95    22.43  p99    34.43    408 req/s  gerador p99 0.30
+1 t2           800  p50  1528.46  p95  2374.77  p99  2441.64    558 req/s  gerador p99 0.26
+1 t2          1200  p50  3718.56  p95  5941.89  p99  6120.92    589 req/s  gerador p99 0.25
+1 t2          1600  p50  6423.41  p95 10558.40  p99 10918.87    554 req/s  gerador p99 0.28
+1 2p1t         400  p50     2.11  p95     3.26  p99     5.13    408 req/s  gerador p99 0.47
+1 2p1t         800  p50     2.07  p95     3.89  p99     5.29    785 req/s  gerador p99 0.44
+1 2p1t        1200  p50     2.44  p95    21.12  p99    36.90   1203 req/s  gerador p99 0.90
+1 2p1t        1600  p50    18.07  p95    95.51  p99   113.45   1572 req/s  gerador p99 0.32
+1 1p2t         400  p50     1.35  p95     2.75  p99     4.23    408 req/s  gerador p99 0.33
+1 1p2t         800  p50     1.59  p95     5.31  p99    29.62    785 req/s  gerador p99 0.31
+1 1p2t        1200  p50     3.99  p95    49.39  p99    83.62   1204 req/s  gerador p99 0.29
+1 1p2t        1600  p50   499.97  p95   723.01  p99   730.77   1400 req/s  gerador p99 0.27
+2 1p2t         400  p50     1.33  p95     2.36  p99     3.46    388 req/s  gerador p99 0.32
+2 1p2t         800  p50     1.55  p95    13.88  p99    58.85    795 req/s  gerador p99 0.30
+2 1p2t        1200  p50     3.73  p95    63.45  p99    89.49   1218 req/s  gerador p99 0.30
+2 1p2t        1600  p50   473.63  p95   854.34  p99   867.92   1399 req/s  gerador p99 0.37
+2 2p1t         400  p50     2.10  p95     3.36  p99     4.37    388 req/s  gerador p99 0.47
+2 2p1t         800  p50     2.09  p95     4.20  p99     8.77    795 req/s  gerador p99 0.45
+2 2p1t        1200  p50     2.33  p95     8.31  p99    25.07   1220 req/s  gerador p99 0.39
+2 2p1t        1600  p50     8.80  p95    50.25  p99    80.40   1602 req/s  gerador p99 0.59
+2 microlote    400  p50     1.37  p95     2.18  p99     3.27    388 req/s  gerador p99 0.32
+2 microlote    800  p50     1.42  p95     2.44  p99     3.55    795 req/s  gerador p99 0.31
+2 microlote   1200  p50     1.59  p95     3.02  p99     5.78   1221 req/s  gerador p99 0.33
+2 microlote   1600  p50     1.71  p95     4.06  p99    24.81   1602 req/s  gerador p99 5.40
+2 t2           400  p50     3.79  p95    46.00  p99    66.94    388 req/s  gerador p99 0.31
+2 t2           800  p50  1298.19  p95  2286.55  p99  2319.13    564 req/s  gerador p99 0.26
+2 t2          1200  p50  3847.02  p95  6185.55  p99  6445.76    579 req/s  gerador p99 0.24
+2 t2          1600  p50  6533.50  p95 10833.43  p99 11198.46    545 req/s  gerador p99 0.32
+0 2_replicas  1600  p50     1.73  p95     3.27  p99     6.12   1609 req/s  gerador p99 0.31
+1 2_replicas  1600  p50     1.77  p95     3.30  p99     6.57   1568 req/s  gerador p99 0.31
+2 2_replicas  1600  p50     1.85  p95     3.87  p99    12.14   1602 req/s  gerador p99 4.41
+
+juntando as repetições
+2p1t         400  n=5994  p50     2.10  p95     3.36 (3.26 a 3.46)  p99     4.94  CV 32%  400 req/s  lote médio 1.00
+2p1t         800  n=11971  p50     2.09  p95     4.08 (3.89 a 4.26)  p99     7.12  CV 46%  799 req/s  lote médio 1.00
+2p1t        1200  n=18116  p50     2.41  p95    15.56 (8.31 a 21.12)  p99    28.54  CV 124%  1207 req/s  lote médio 1.00
+2p1t        1600  n=23887  p50    26.48  p95   204.15 (50.25 a 234.90)  p99   249.71  CV 121%  1603 req/s  lote médio 1.00
+t2           400  n=5994  p50     3.85  p95    35.93 (22.43 a 46.00)  p99    64.45  CV 148%  400 req/s  lote médio 1.00
+t2           800  n=11971  p50  1447.32  p95  2302.21 (2263.03 a 2374.77)  p99  2405.91  CV 41%  571 req/s  lote médio 1.00
+t2          1200  n=18116  p50  3882.26  p95  6170.26 (5941.89 a 6422.75)  p99  6546.90  CV 40%  580 req/s  lote médio 1.00
+t2          1600  n=23887  p50  6439.17  p95 10499.60 (10092.69 a 10833.43)  p99 10995.38  CV 41%  561 req/s  lote médio 1.00
+1p2t         400  n=5994  p50     1.33  p95     2.47 (2.36 a 2.75)  p99     3.83  CV 40%  400 req/s  lote médio 1.00
+1p2t         800  n=11971  p50     1.59  p95     8.31 (5.31 a 13.88)  p99    37.66  CV 210%  798 req/s  lote médio 1.00
+1p2t        1200  n=18116  p50     3.36  p95    40.29 (24.44 a 63.45)  p99    81.47  CV 174%  1207 req/s  lote médio 1.00
+1p2t        1600  n=23887  p50   460.09  p95   792.33 (723.01 a 854.34)  p99   862.16  CV 38%  1409 req/s  lote médio 1.00
+microlote    400  n=5994  p50     1.38  p95     2.35 (2.18 a 2.54)  p99     3.51  CV 33%  400 req/s  lote médio 1.24
+microlote    800  n=11971  p50     1.42  p95     2.45 (2.39 a 2.52)  p99     3.60  CV 63%  798 req/s  lote médio 1.57
+microlote   1200  n=18116  p50     1.57  p95     3.15 (2.99 a 3.63)  p99     6.95  CV 97%  1208 req/s  lote médio 2.07
+microlote   1600  n=23887  p50     1.71  p95     3.74 (3.34 a 4.06)  p99    20.73  CV 138%  1593 req/s  lote médio 2.61
+2_replicas  1600  n=23887  p50     1.78  p95     3.47 (3.27 a 3.87)  p99     7.73  CV 76%  1593 req/s  lote médio 1.76
+[gravado] resultados/carga.json
+######## 05_qualidade 2026-12-19T19:28:38-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+predições diferentes do lote 1:
+lote 2: queda de F1 +0.13 p.p. · IC 95% [+0.03, +0.25] · McNemar p=0.062 (5 só a referência acerta, 0 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 3: queda de F1 +0.13 p.p. · IC 95% [-0.00, +0.25] · McNemar p=0.125 (6 só a referência acerta, 1 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 4: queda de F1 +0.10 p.p. · IC 95% [-0.03, +0.25] · McNemar p=0.289 (6 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 5: queda de F1 +0.07 p.p. · IC 95% [-0.08, +0.22] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.22 p.p. (orçamento: 1.00).
+lote 6: queda de F1 +0.15 p.p. · IC 95% [+0.02, +0.30] · McNemar p=0.070 (7 só a referência acerta, 1 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.30 p.p. (orçamento: 1.00).
+lote 7: queda de F1 +0.12 p.p. · IC 95% [-0.00, +0.25] · McNemar p=0.125 (6 só a referência acerta, 1 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 8: queda de F1 +0.08 p.p. · IC 95% [-0.08, +0.23] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.23 p.p. (orçamento: 1.00).
+lote 32: queda de F1 +0.20 p.p. · IC 95% [+0.05, +0.40] · McNemar p=0.039 (10 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.40 p.p. (orçamento: 1.00).
+lote 256: queda de F1 +0.07 p.p. · IC 95% [-0.08, +0.23] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.23 p.p. (orçamento: 1.00).
+
+contra o fp32 do trabalho 1:
+lote_1: queda de F1 -0.05 p.p. · IC 95% [-0.15, +0.05] · McNemar p=0.625 (1 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).
+  5 de 4000 predições alteradas
+lote_8: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.18] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).
+  9 de 4000 predições alteradas
+servico_2_clientes: queda de F1 -0.05 p.p. · IC 95% [-0.15, +0.05] · McNemar p=0.625 (1 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).
+  5 de 4000 predições alteradas
+servico_16_clientes: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.18] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).
+  9 de 4000 predições alteradas
+[gravado] resultados/qualidade.json
+######## 06_contrato_e_hipotese 2026-12-19T19:29:05-03:00
+
+== t2 (vazão já com a folga, p95 a 800 req/s por réplica)
+dimensão                           medido              alvo  veredito
+-----------------------------------------------------------------------
+p95 fim a fim                  2302.21 ms         ≤ 4.00 ms  VIOLA
+throughput (1 réplica)          390 req/s       ≥ 400 req/s  VIOLA
+artefato em disco                 8.61 MB        ≤ 30.00 MB  ATENDE
+queda de macro-F1               0.18 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (5 réplicas)         US$ 350         ≤ US$ 150  VIOLA
+
+== 1p2t (vazão já com a folga, p95 a 800 req/s por réplica)
+dimensão                           medido              alvo  veredito
+-----------------------------------------------------------------------
+p95 fim a fim                     8.31 ms         ≤ 4.00 ms  VIOLA
+throughput (1 réplica)         1011 req/s       ≥ 400 req/s  ATENDE
+artefato em disco                 8.61 MB        ≤ 30.00 MB  ATENDE
+queda de macro-F1               0.18 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (2 réplicas)         US$ 140         ≤ US$ 150  ATENDE
+
+== 2p1t (vazão já com a folga, p95 a 800 req/s por réplica)
+dimensão                           medido              alvo  veredito
+-----------------------------------------------------------------------
+p95 fim a fim                     4.08 ms         ≤ 4.00 ms  VIOLA
+throughput (1 réplica)         1181 req/s       ≥ 400 req/s  ATENDE
+artefato em disco                 8.61 MB        ≤ 30.00 MB  ATENDE
+queda de macro-F1               0.18 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (2 réplicas)         US$ 140         ≤ US$ 150  ATENDE
+
+== microlote (vazão já com a folga, p95 a 800 req/s por réplica)
+dimensão                          medido              alvo  veredito
+----------------------------------------------------------------------
+p95 fim a fim                    2.45 ms         ≤ 4.00 ms  ATENDE
+throughput (1 réplica)        3758 req/s       ≥ 400 req/s  ATENDE
+artefato em disco                8.61 MB        ≤ 30.00 MB  ATENDE
+queda de macro-F1              0.18 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (1 réplica)          US$ 70         ≤ US$ 150  ATENDE
+
+cumprem tudo: ['microlote'] · maior capacidade: microlote
+
+Capacidade, 1 processo e 2 threads (req/s)     1050 a 1350   medido 1444.50   acima da faixa
+Capacidade, 2 processos e 1 thread (req/s)     1050 a 1550   medido 1686.75   acima da faixa
+Razão entre as duas                            0.9 a 1.25   medido 1.17   na faixa
+p95 a 800 req/s com 2 processos (ms)           2.8 a 4.8   medido 4.08   na faixa
+p99 a 800 req/s com 2 processos (ms)           4 a 8   medido 7.12   na faixa
+Maior lote em 4 ms, esperando encher           2 a 3   medido 3.00   na faixa
+Tempo do modelo com lote 4 / lote 1            1.3 a 2.2   medido 1.28   abaixo da faixa
+Capacidade com microlote (req/s)               1600 a 2500   medido 5369.00   acima da faixa
+Microlote / 1 processo sem lote                1.4 a 2   medido 3.72   acima da faixa
+p95 a 800 req/s com microlote (ms)             1.7 a 3   medido 2.45   na faixa
+Lote médio do microlote a 800 req/s            1 a 2   medido 1.57   na faixa
+[gravado] resultados/contrato_hipotese.json
+######## fim 2026-12-19T19:29:07-03:00

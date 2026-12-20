@@ -6,7 +6,8 @@ usado como estudo de caso (texto do chamado → prioridade P1 a P4, em CPU).
 - `tartaruga_e_apoio/`: código fornecido pelo professor (não foi alterado)
 - `trabalho1/`: Trabalho 1, diagnóstico de performance
 - `trabalho2/`: Trabalho 2, intervenções no modelo
-- `docs/`: orçamento de qualidade e hipóteses da IA, registrados antes das medições
+- `trabalho3/`: Trabalho 3, intervenções no sistema
+- `docs/`: orçamento de qualidade, protocolo e hipóteses da IA, registrados antes das medições
 
 ## Trabalho 1: diagnóstico
 
@@ -77,3 +78,40 @@ bash rodar_tudo.sh
 O script usa o modelo fp32 de `trabalho1/artefatos/` (treina se não existir) e
 prende o processo às CPUs 2 e 3. Para usar outras: `CPUS=0,1 bash rodar_tudo.sh`.
 Precisa de Linux ou WSL.
+
+## Trabalho 3: intervenções no sistema
+
+O pico passa para 1.600 req/s com o mesmo teto de US$ 150 por mês. A
+configuração final usa 2 réplicas (US$ 140): pré-processamento compilado com
+Numba, com a mesma saída de antes, e lote dinâmico sem espera, que atende de uma
+vez até 8 chamados que já estão na fila. O p95 com o pico inteiro foi de 3,47 ms
+e cada réplica aguenta ~5.400 req/s.
+
+| Arquivo | O que faz |
+|---|---|
+| `pre_compilado.py` | pré-processamento em Numba, com o mesmo md5 |
+| `servidor.py`, `replica.py` | o serviço em outro processo, as configurações e o cliente |
+| `01_ponto_de_partida.py` | ficha, conferência da saída e tempo de cada parte |
+| `02_curva_lote.py` | curva de lote, joelho e ponto de operação |
+| `03_capacidade.py` | vazão máxima das configurações |
+| `04_carga.py` | latência com chegadas de Poisson, com 1 e 2 réplicas |
+| `05_qualidade.py`, `07_qualidade_por_lote.py` | predições e macro-F1 em cada lote e pelo serviço |
+| `06_contrato_e_hipotese.py` | contrato e previsões da IA |
+| `vigia_windows.ps1` | clock e uso dos outros programas durante a rodada |
+| `resultados/`, `resultados_repeticao/` | rodada oficial e repetição (19/12/2026) |
+
+A etapa 7 foi criada depois da rodada oficial. Ela não mede tempo, então rodei
+só essa parte e juntei o resultado ao da oficial.
+
+Para reproduzir (Linux ou WSL, com pelo menos 8 CPUs lógicas), no ambiente dos
+trabalhos anteriores:
+
+```bash
+pip install numba==0.68.1
+cd trabalho3
+bash rodar_tudo.sh
+```
+
+Precisa do `trabalho2/artefatos/poda50_int8.pt`, que o
+`trabalho2/02_compressao.py` gera. O uso do notebook por outros programas muda
+muito os números, então feche tudo antes.

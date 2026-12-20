@@ -1,0 +1,200 @@
+{
+  "n": 4000,
+  "f1_ref": 0.9133268891501687,
+  "contra_lote1": {
+    "2": {
+      "alteradas": 6,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.1264239735047301,
+      "ic_inf_pp": 0.025543782615999048,
+      "ic_sup_pp": 0.24845556627214785,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 5,
+        "so_novo_acerta": 0,
+        "p_valor": 0.0625
+      }
+    },
+    "3": {
+      "alteradas": 8,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.12521577172242004,
+      "ic_inf_pp": -0.0005059811353119672,
+      "ic_sup_pp": 0.2542374823538387,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 1,
+        "p_valor": 0.125
+      }
+    },
+    "4": {
+      "alteradas": 8,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.09985043046131237,
+      "ic_inf_pp": -0.02809244688692397,
+      "ic_sup_pp": 0.2513306966263082,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 2,
+        "p_valor": 0.2890625
+      }
+    },
+    "5": {
+      "alteradas": 9,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.22 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.07453409277604628,
+      "ic_inf_pp": -0.07744002238751962,
+      "ic_sup_pp": 0.22495072228888152,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 3,
+        "p_valor": 0.5078125
+      }
+    },
+    "6": {
+      "alteradas": 9,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.30 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.14991910072388315,
+      "ic_inf_pp": 0.022356147022462858,
+      "ic_sup_pp": 0.3005773093258845,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 7,
+        "so_novo_acerta": 1,
+        "p_valor": 0.0703125
+      }
+    },
+    "7": {
+      "alteradas": 8,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.12453994922051459,
+      "ic_inf_pp": -0.0016420496121000107,
+      "ic_sup_pp": 0.25324370726893874,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 1,
+        "p_valor": 0.125
+      }
+    },
+    "8": {
+      "alteradas": 10,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.23 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.07531171070317422,
+      "ic_inf_pp": -0.07644845010736367,
+      "ic_sup_pp": 0.22628953010639494,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 3,
+        "p_valor": 0.5078125
+      }
+    },
+    "32": {
+      "alteradas": 13,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.40 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.20139933020586476,
+      "ic_inf_pp": 0.04620962178992583,
+      "ic_sup_pp": 0.39713667519487256,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 10,
+        "so_novo_acerta": 2,
+        "p_valor": 0.03857421875
+      }
+    },
+    "256": {
+      "alteradas": 11,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.23 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.07355052716456756,
+      "ic_inf_pp": -0.07586561785320105,
+      "ic_sup_pp": 0.22702386718168152,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 6,
+        "so_novo_acerta": 3,
+        "p_valor": 0.5078125
+      }
+    }
+  },
+  "contra_ref": {
+    "lote_1": {
+      "alteradas": 5,
+      "alteradas_lote1": 0,
+      "f1": 0.913818658432257,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.04917692820882724,
+      "ic_inf_pp": -0.15083565681242778,
+      "ic_sup_pp": 0.051274775389658356,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 1,
+        "so_novo_acerta": 3,
+        "p_valor": 0.625
+      }
+    },
+    "lote_8": {
+      "alteradas": 9,
+      "alteradas_lote1": 10,
+      "f1": 0.9130655413252252,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.026134782494346975,
+      "ic_inf_pp": -0.12464294480075742,
+      "ic_sup_pp": 0.1752436128387172,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 5,
+        "so_novo_acerta": 4,
+        "p_valor": 1.0
+      }
+    },
+    "servico_2_clientes": {
+      "alteradas": 5,
+      "alteradas_lote1": 0,
+      "f1": 0.913818658432257,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).",
+      "queda_pp": -0.04917692820882724,
+      "ic_inf_pp": -0.15083565681242778,
+      "ic_sup_pp": 0.051274775389658356,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 1,
+        "so_novo_acerta": 3,
+        "p_valor": 0.625
+      }
+    },
+    "servico_16_clientes": {
+      "alteradas": 9,
+      "alteradas_lote1": 10,
+      "f1": 0.9130655413252252,
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.026134782494346975,
+      "ic_inf_pp": -0.12464294480075742,
+      "ic_sup_pp": 0.1752436128387172,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 5,
+        "so_novo_acerta": 4,
+        "p_valor": 1.0
+      }
+    }
+  },
+  "lote_medio_2_clientes": 1.0,
+  "lote_medio_16_clientes": 7.9905
+}

@@ -22,8 +22,11 @@ docs/*
 !docs/trabalho1-hipotese-ia.md
 !docs/trabalho2-hipotese-ia.md
 !docs/trabalho2-orcamento.md
+!docs/trabalho3-hipotese-ia.md
+!docs/trabalho3-protocolo.md
 trabalho1/gerar_relatorio.py
 trabalho2/gerar_relatorio.py
+trabalho3/gerar_relatorio.py
 
 # relatório (entregue à parte) e arquivos temporários do Word
 *.docx

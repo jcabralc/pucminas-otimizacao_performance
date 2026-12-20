@@ -1,0 +1,21 @@
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.2 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+lote 1: queda de F1 -0.05 p.p. · IC 95% [-0.15, +0.05] · McNemar p=0.625 (1 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).
+lote 2: queda de F1 +0.08 p.p. · IC 95% [-0.07, +0.21] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.21 p.p. (orçamento: 1.00).
+lote 3: queda de F1 +0.08 p.p. · IC 95% [-0.05, +0.20] · McNemar p=0.453 (5 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).
+lote 4: queda de F1 +0.05 p.p. · IC 95% [-0.10, +0.20] · McNemar p=0.754 (6 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).
+lote 5: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.17] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.17 p.p. (orçamento: 1.00).
+lote 6: queda de F1 +0.10 p.p. · IC 95% [-0.03, +0.25] · McNemar p=0.289 (6 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 7: queda de F1 +0.08 p.p. · IC 95% [-0.08, +0.22] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.22 p.p. (orçamento: 1.00).
+lote 8: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.18] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).
+[gravado] resultados/qualidade_por_lote.json

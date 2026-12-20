@@ -1,0 +1,51 @@
+{
+  "nomes": {
+    "t2": "Trabalho 2 (1 processo, 2 threads)",
+    "1p2t": "Pré compilado, 1 processo, 2 threads",
+    "2p1t": "Pré compilado, 2 processos, 1 thread",
+    "microlote": "Pré compilado, microlote (N = 8, T = 0)"
+  },
+  "resumo": {
+    "t2": {
+      "mediana": 557.75,
+      "min": 546.5,
+      "max": 610.0,
+      "cv": 4.014248754860896,
+      "lote_medio": 1.0,
+      "servico_p50_ms": 1.6153419999795915
+    },
+    "2p1t_2nucleos": {
+      "mediana": 1703.75,
+      "min": 1636.25,
+      "max": 1744.25,
+      "cv": 2.2520446329661477,
+      "lote_medio": 1.0,
+      "servico_p50_ms": 0.989155499993899
+    },
+    "microlote": {
+      "mediana": 5369.0,
+      "min": 5287.25,
+      "max": 5548.0,
+      "cv": 1.689373017093934,
+      "lote_medio": 8.0,
+      "servico_p50_ms": 1.14431299999751
+    },
+    "1p2t": {
+      "mediana": 1444.5,
+      "min": 1323.25,
+      "max": 1509.5,
+      "cv": 4.268302153780523,
+      "lote_medio": 1.0,
+      "servico_p50_ms": 0.5706029999998918
+    },
+    "2p1t": {
+      "mediana": 1686.75,
+      "min": 1602.25,
+      "max": 1698.0,
+      "cv": 2.1710706633141066,
+      "lote_medio": 1.0,
+      "servico_p50_ms": 1.001811999998381
+    }
+  },
+  "repeticoes": 5
+}

@@ -7,6 +7,7 @@ usado como estudo de caso (texto do chamado → prioridade P1 a P4, em CPU).
 - `trabalho1/`: Trabalho 1, diagnóstico de performance
 - `trabalho2/`: Trabalho 2, intervenções no modelo
 - `trabalho3/`: Trabalho 3, intervenções no sistema
+- `trabalho4/`: Trabalho 4, relatório final, com tudo medido de novo
 - `docs/`: orçamento de qualidade, protocolo e hipóteses da IA, registrados antes das medições
 
 ## Trabalho 1: diagnóstico
@@ -115,3 +116,35 @@ bash rodar_tudo.sh
 Precisa do `trabalho2/artefatos/poda50_int8.pt`, que o
 `trabalho2/02_compressao.py` gera. O uso do notebook por outros programas muda
 muito os números, então feche tudo antes.
+
+## Trabalho 4: relatório final
+
+Mede tudo de novo com o mesmo protocolo, do baseline à configuração final, e
+cria um portão de performance. Com 2 réplicas (US$ 140 por mês) e 1.600 req/s, o
+p95 foi de 3,77 ms, para um limite de 4 ms. A margem é pequena: 4 das 10
+repetições das duas rodadas passaram do limite.
+
+| Arquivo | O que faz |
+|---|---|
+| `01_trajetoria.py` | baseline e cada mudança somada à anterior |
+| `02_final.py` | configuração final no pico, qualidade e custo |
+| `portao.py` | portão de performance: aprova ou reprova uma versão |
+| `03_portao.py` | ruído, tolerância e teste do portão com pioras de propósito |
+| `04_conferencia.py` | refaz as contas a partir dos CSVs |
+| `servidor.py`, `replica.py`, `pre_final.py` | serviço, cliente e pré-processamento final |
+| `portao-exemplo.yml` | exemplo para o GitHub Actions, não ativado |
+| `resultados/`, `resultados_repeticao/` | rodada oficial e repetição (20/12/2026) |
+
+A etapa 4 foi criada depois das duas rodadas. Ela não mede nada, só lê os CSVs.
+O protocolo, registrado antes de medir, está em `docs/trabalho4-protocolo.md`.
+
+Para reproduzir (Linux ou WSL, com pelo menos 8 CPUs lógicas, na tomada e com os
+outros programas fechados), em cerca de 20 minutos:
+
+```bash
+pip install -r trabalho4/requirements-freeze.txt --extra-index-url https://download.pytorch.org/whl/cpu
+cd trabalho4
+bash rodar_tudo.sh
+```
+
+Só o portão, na versão atual: `python portao.py`.

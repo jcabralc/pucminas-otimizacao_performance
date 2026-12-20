@@ -1,0 +1,57 @@
+Teste do comando do portão em 20/12/2026, fora das rodadas.
+
+1) Às 16:25, com a máquina aparentemente livre, mas sem registrar o uso durante o teste:
+python portao.py --config final   (2026-12-20T16:25:34-03:00)
+{'p95_ms': 124.05, 'throughput_req_s': 2536.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=124.05 viola o contrato (4.00)
+  - p95_ms=124.05 piorou 4390% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=2536.00 piorou 53% frente à referência 5400.50 (tolerância 33%)
+{'p95_ms': 434.08, 'throughput_req_s': 1139.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=434.08 viola o contrato (4.00)
+  - p95_ms=434.08 piorou 15613% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=1139.00 viola o contrato (1142.86)
+  - throughput_req_s=1139.00 piorou 79% frente à referência 5400.50 (tolerância 33%)
+PORTÃO: REPROVADO
+código de saída: 1
+python portao.py --config sem_microlote   (2026-12-20T16:26:40-03:00)
+{'p95_ms': 6.23, 'throughput_req_s': 1239.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=6.23 viola o contrato (4.00)
+  - p95_ms=6.23 piorou 125% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=1239.00 piorou 77% frente à referência 5400.50 (tolerância 33%)
+{'p95_ms': 8.4, 'throughput_req_s': 1261.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=8.40 viola o contrato (4.00)
+  - p95_ms=8.40 piorou 204% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=1261.00 piorou 77% frente à referência 5400.50 (tolerância 33%)
+PORTÃO: REPROVADO
+código de saída: 1
+
+2) Às 16:29, com o uso dos outros programas registrado durante o teste (média de 0,27 núcleo):
+python portao.py --config final   (2026-12-20T16:29:13-03:00)
+{'p95_ms': 4.97, 'throughput_req_s': 4824.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=4.97 viola o contrato (4.00)
+  - p95_ms=4.97 piorou 80% frente à referência 2.76 (tolerância 33%)
+{'p95_ms': 2.9, 'throughput_req_s': 4960.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+PORTÃO: APROVADO
+código de saída: 0
+python portao.py --config final   (2026-12-20T16:30:06-03:00)
+{'p95_ms': 2.9, 'throughput_req_s': 5212.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+PORTÃO: APROVADO
+código de saída: 0
+python portao.py --config final   (2026-12-20T16:30:41-03:00)
+{'p95_ms': 5.11, 'throughput_req_s': 4286.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=5.11 viola o contrato (4.00)
+  - p95_ms=5.11 piorou 85% frente à referência 2.76 (tolerância 33%)
+{'p95_ms': 2.86, 'throughput_req_s': 5077.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+PORTÃO: APROVADO
+código de saída: 0
+python portao.py --config sem_microlote   (2026-12-20T16:31:34-03:00)
+{'p95_ms': 31.24, 'throughput_req_s': 1265.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=31.24 viola o contrato (4.00)
+  - p95_ms=31.24 piorou 1031% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=1265.00 piorou 77% frente à referência 5400.50 (tolerância 33%)
+{'p95_ms': 12.62, 'throughput_req_s': 1271.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+  - p95_ms=12.62 viola o contrato (4.00)
+  - p95_ms=12.62 piorou 357% frente à referência 2.76 (tolerância 33%)
+  - throughput_req_s=1271.00 piorou 76% frente à referência 5400.50 (tolerância 33%)
+PORTÃO: REPROVADO
+código de saída: 1

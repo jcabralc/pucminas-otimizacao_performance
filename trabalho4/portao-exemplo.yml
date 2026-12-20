@@ -1,0 +1,17 @@
+# Exemplo para o GitHub Actions, não está ativo. Para usar, copie para .github/workflows/.
+# Precisa de uma máquina própria (self-hosted): nas compartilhadas, o ruído reprova versões boas.
+name: portão de performance
+on: [pull_request]
+concurrency: portao-de-performance   # uma medição por vez
+jobs:
+  portao:
+    runs-on: [self-hosted, linux, performance]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          clean: false   # mantém os modelos já gerados em trabalho1/ e trabalho2/
+      - run: |
+          source ~/.venv-tartaruga/bin/activate
+          [ -f trabalho2/artefatos/poda50_int8.pt ] || (cd trabalho2 && python 02_compressao.py)
+          cd trabalho4 && python portao.py

@@ -1,0 +1,166 @@
+######## 01_trajetoria 2026-12-20T13:00:31-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 2.9 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+pré-processamento idêntico ao da bancada em 7200 textos sem acento
+pré-processamento idêntico ao da bancada em 1005 textos com acento
+{'onde': 'máquina própria (confirme)', 'cpu': 'Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz', 'nucleos_logicos': 8, 'ram': '3.7 GB', 'l3': '8192K', 'simd': 'SSE42 AVX F16C FMA3 AVX2 AVX512F', 'sistema': 'Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43', 'python': '3.14.4', 'nucleos_fisicos': 4, 'freq_mhz': '1498', 'energia': 'na tomada', 'cpu_ocupada_pct': 0.3, 'torch': '2.15.0+cpu', 'numpy': '2.5.4', 'numba': '0.68.1', 'onnx': '1.23.2', 'onnxruntime': '1.31.1', 'psutil': '7.2.2', 'threads_torch': 2, 'threads_interop_torch': 4, 'OMP_NUM_THREADS': '2'}
+rodada 1: baseline 118  pre_rapido 215  m2 560  m3 1506  final 4980
+rodada 2: baseline 111  pre_rapido 214  m2 620  m3 1462  final 5792
+rodada 3: baseline 112  pre_rapido 206  m2 610  m3 1536  final 5531
+rodada 4: baseline 122  pre_rapido 202  m2 601  m3 1356  final 5475
+rodada 5: baseline 114  pre_rapido 214  m2 600  m3 1528  final 5636
+rodada 6: baseline 114  pre_rapido 224  m2 558  m3 1488  final 5602
+rodada 7: baseline 112  pre_rapido 192  m2 550  m3 1424  final 5708
+rodada 8: baseline 112  pre_rapido 192  m2 570  m3 1470  final 5370
+rodada 9: baseline 114  pre_rapido 202  m2 595  m3 1518  final 5709
+rodada 10: baseline 106  pre_rapido 208  m2 600  m3 1362  final 5681
+baseline    p50   8.95  p95  10.76  CV  20%     113 req/s   94.4 MB  21 réplicas  US$ 1472  memória 401 MB  ganho p95 1.0x [1. 1.]  capacidade 1.0x [1. 1.]
+pre_rapido  p50   4.64  p95   6.59  CV  18%     207 req/s   94.4 MB  12 réplicas  US$ 841  memória 400 MB  ganho p95 1.6x [1.3 2. ]  capacidade 1.8x [1.8 1.9]
+m2          p50   1.77  p95   2.47  CV  21%     597 req/s    8.6 MB  4 réplicas  US$ 280  memória 321 MB  ganho p95 4.3x [3.4 5. ]  capacidade 5.3x [4.9 5.4]
+m3          p50   0.77  p95   1.05  CV  16%    1479 req/s    8.6 MB  2 réplicas  US$ 140  memória 365 MB  ganho p95 10.3x [ 9.2 11.3]  capacidade 13.1x [12.5 13.4]
+final       p50   0.77  p95   1.00  CV  14%    5619 req/s    8.6 MB  1 réplicas  US$ 70  memória 365 MB  ganho p95 10.7x [10.  11.6]  capacidade 49.7x [47.5 51.1]
+[gravado] resultados/trajetoria.json
+[gravado] resultados/ficha_ambiente.json
+######## 02_final 2026-12-20T13:04:59-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+pico          0  p50 1.91  p95 4.42  p99 19.97  CV 151%  1608 req/s  gerador p99 4.29
+pico          1  p50 1.75  p95 3.10  p99 6.50  CV 93%  1605 req/s  gerador p99 0.38
+pico          2  p50 1.78  p95 3.78  p99 25.92  CV 164%  1598 req/s  gerador p99 1.22
+pico          3  p50 1.82  p95 4.02  p99 29.45  CV 213%  1614 req/s  gerador p99 0.42
+pico          4  p50 1.78  p95 4.19  p99 15.40  CV 137%  1614 req/s  gerador p99 1.00
+uma_replica   0  p50 1.65  p95 2.98  p99 7.29  CV 64%  1604 req/s  gerador p99 0.39
+com_acento    0  p50 1.80  p95 4.05  p99 15.11  CV 122%  1604 req/s  gerador p99 0.38
+texto_dobrado 0  p50 1.73  p95 3.00  p99 4.19  CV 39%  1603 req/s  gerador p99 0.29
+uma_replica   1  p50 1.66  p95 3.34  p99 28.01  CV 180%  1589 req/s  gerador p99 0.34
+com_acento    1  p50 1.81  p95 4.02  p99 21.95  CV 152%  1589 req/s  gerador p99 15.11
+texto_dobrado 1  p50 1.81  p95 3.39  p99 12.42  CV 118%  1589 req/s  gerador p99 0.38
+uma_replica   2  p50 1.65  p95 2.70  p99 3.31  CV 29%  1622 req/s  gerador p99 0.34
+com_acento    2  p50 1.85  p95 4.03  p99 11.61  CV 138%  1621 req/s  gerador p99 3.82
+texto_dobrado 2  p50 1.82  p95 3.92  p99 13.52  CV 109%  1621 req/s  gerador p99 0.31
+
+pico           n=80414  p50 1.81  p95 3.78 (3.10 a 4.42)  p99 17.80  CV 163%  lote médio 1.82
+uma_replica    n=24080  p50 1.65  p95 2.94 (2.70 a 3.34)  p99 7.38  CV 128%  lote médio 2.51
+com_acento     n=24080  p50 1.82  p95 4.04 (4.02 a 4.05)  p99 15.03  CV 138%  lote médio 1.79
+texto_dobrado  n=24080  p50 1.79  p95 3.34 (3.00 a 3.92)  p99 9.95  CV 100%  lote médio 1.80
+
+pelo serviço, com 1.600 req/s: queda de F1 +0.00 p.p. · IC 95% [-0.10, +0.10] · McNemar p=1.000 (2 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.10 p.p. (orçamento: 1.00).
+lote 1: queda de F1 -0.05 p.p. · IC 95% [-0.15, +0.05] · McNemar p=0.625 (1 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).
+lote 2: queda de F1 +0.08 p.p. · IC 95% [-0.07, +0.21] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.21 p.p. (orçamento: 1.00).
+lote 3: queda de F1 +0.08 p.p. · IC 95% [-0.05, +0.20] · McNemar p=0.453 (5 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).
+lote 4: queda de F1 +0.05 p.p. · IC 95% [-0.10, +0.20] · McNemar p=0.754 (6 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).
+lote 5: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.17] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.17 p.p. (orçamento: 1.00).
+lote 6: queda de F1 +0.10 p.p. · IC 95% [-0.03, +0.25] · McNemar p=0.289 (6 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).
+lote 7: queda de F1 +0.08 p.p. · IC 95% [-0.08, +0.22] · McNemar p=0.508 (6 só a referência acerta, 3 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.22 p.p. (orçamento: 1.00).
+lote 8: queda de F1 +0.03 p.p. · IC 95% [-0.12, +0.18] · McNemar p=1.000 (5 só a referência acerta, 4 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).
+chamados que receberam respostas diferentes entre as passagens: 16
+
+== contrato no pico de 1.600 req/s
+dimensão                          medido              alvo  veredito
+----------------------------------------------------------------------
+p95 fim a fim                    3.78 ms         ≤ 4.00 ms  ATENDE
+throughput (1 réplica)        3933 req/s       ≥ 400 req/s  ATENDE
+artefato em disco                8.61 MB        ≤ 30.00 MB  ATENDE
+queda de macro-F1              0.25 p.p.       ≤ 1.00 p.p.  ATENDE
+custo mensal (1 réplica)          US$ 70         ≤ US$ 150  ATENDE
+custo com 2 réplicas: US$ 140.16
+[gravado] resultados/final.json
+######## 03_portao 2026-12-20T13:07:55-03:00
+chamados gerados: 3200 (média de 1752 caracteres)
+featurização do conjunto: 3.1 s
+modelo: 23.61 M parâmetros (94 MB em fp32)
+pesos carregados de /mnt/c/git/pucminas-otimizacao_performance/trabalho1/artefatos/modelo.pt (sem treino)
+ 1  p95 2.85 ms  5719 req/s
+ 2  p95 2.97 ms  5184 req/s
+ 3  p95 2.49 ms  4944 req/s
+ 4  p95 2.77 ms  5616 req/s
+ 5  p95 2.46 ms  5328 req/s
+ 6  p95 2.30 ms  5584 req/s
+ 7  p95 3.24 ms  5520 req/s
+ 8  p95 2.68 ms  5078 req/s
+ 9  p95 2.23 ms  4960 req/s
+10  p95 2.25 ms  5103 req/s
+11  p95 2.90 ms  5496 req/s
+12  p95 3.68 ms  5320 req/s
+13  p95 2.25 ms  4603 req/s
+14  p95 2.92 ms  5548 req/s
+15  p95 2.93 ms  5372 req/s
+16  p95 2.16 ms  4872 req/s
+17  p95 2.23 ms  5024 req/s
+18  p95 2.87 ms  5608 req/s
+19  p95 2.23 ms  5360 req/s
+20  p95 3.07 ms  5501 req/s
+CV do p95 15.1%, da capacidade 5.6% -> tolerância 38%
+alarmes falsos em 10 execuções, sem medir de novo: {'5.0': 8, '10.0': 7, '37.7': 1}
+
+final: APROVADO em 1 medição(ões)
+   {'p95_ms': 3.18, 'throughput_req_s': 5368.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+
+sem_microlote: REPROVADO em 2 medição(ões)
+   {'p95_ms': 5654.65, 'throughput_req_s': 537.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=5654.65 viola o contrato (4.00)
+    - p95_ms=5654.65 piorou 195660% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=537.00 viola o contrato (1142.86)
+    - throughput_req_s=537.00 piorou 90% frente à referência 5366.00 (tolerância 38%)
+   {'p95_ms': 143.45, 'throughput_req_s': 1054.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=143.45 viola o contrato (4.00)
+    - p95_ms=143.45 piorou 4866% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=1054.00 viola o contrato (1142.86)
+    - throughput_req_s=1054.00 piorou 80% frente à referência 5366.00 (tolerância 38%)
+
+pre_python: REPROVADO em 2 medição(ões)
+   {'p95_ms': 378.32, 'throughput_req_s': 696.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=378.32 viola o contrato (4.00)
+    - p95_ms=378.32 piorou 12997% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=696.00 viola o contrato (1142.86)
+    - throughput_req_s=696.00 piorou 87% frente à referência 5366.00 (tolerância 38%)
+   {'p95_ms': 143.03, 'throughput_req_s': 872.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=143.03 viola o contrato (4.00)
+    - p95_ms=143.03 piorou 4852% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=872.00 viola o contrato (1142.86)
+    - throughput_req_s=872.00 piorou 84% frente à referência 5366.00 (tolerância 38%)
+
+sem_cache: REPROVADO em 2 medição(ões)
+   {'p95_ms': 5.3, 'throughput_req_s': 1672.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=5.30 viola o contrato (4.00)
+    - p95_ms=5.30 piorou 84% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=1672.00 piorou 69% frente à referência 5366.00 (tolerância 38%)
+   {'p95_ms': 5.47, 'throughput_req_s': 1648.0, 'artefato_mb': 8.61, 'queda_f1_pp': 0.25}
+    - p95_ms=5.47 viola o contrato (4.00)
+    - p95_ms=5.47 piorou 89% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=1648.00 piorou 69% frente à referência 5366.00 (tolerância 38%)
+
+aluno512: REPROVADO em 2 medição(ões)
+   {'p95_ms': 2.15, 'throughput_req_s': 3644.0, 'artefato_mb': 10.51, 'queda_f1_pp': 2.66}
+    - queda_f1_pp=2.66 viola o contrato (1.00)
+   {'p95_ms': 2.37, 'throughput_req_s': 3448.0, 'artefato_mb': 10.51, 'queda_f1_pp': 2.66}
+    - queda_f1_pp=2.66 viola o contrato (1.00)
+
+fp32: REPROVADO em 2 medição(ões)
+   {'p95_ms': 1003.21, 'throughput_req_s': 627.0, 'artefato_mb': 94.45, 'queda_f1_pp': 0.0}
+    - p95_ms=1003.21 viola o contrato (4.00)
+    - p95_ms=1003.21 piorou 34630% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=627.00 viola o contrato (1142.86)
+    - throughput_req_s=627.00 piorou 88% frente à referência 5366.00 (tolerância 38%)
+    - artefato_mb=94.45 viola o contrato (30.00)
+   {'p95_ms': 827.44, 'throughput_req_s': 632.0, 'artefato_mb': 94.45, 'queda_f1_pp': 0.0}
+    - p95_ms=827.44 viola o contrato (4.00)
+    - p95_ms=827.44 piorou 28545% frente à referência 2.89 (tolerância 38%)
+    - throughput_req_s=632.00 viola o contrato (1142.86)
+    - throughput_req_s=632.00 piorou 88% frente à referência 5366.00 (tolerância 38%)
+    - artefato_mb=94.45 viola o contrato (30.00)
+[gravado] resultados/portao.json
+######## fim 2026-12-20T13:19:09-03:00

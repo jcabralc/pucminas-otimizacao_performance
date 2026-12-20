@@ -1,0 +1,379 @@
+{
+  "resumo": {
+    "pico": {
+      "n": 80414,
+      "p50": 1.789722090734358,
+      "p95": 3.7690931436884494,
+      "p99": 14.797286875767428,
+      "media": 2.34217503943162,
+      "cv": 146.30409620722432,
+      "p95_min": 3.391149680336979,
+      "p95_max": 5.015592304971506,
+      "vazao": 1608.1640419539983,
+      "lote_medio": 1.8210991072402294,
+      "atraso_gerador_p99": 14.28260934055744
+    },
+    "uma_replica": {
+      "n": 24080,
+      "p50": 1.6587165013106642,
+      "p95": 3.2385771043720974,
+      "p99": 16.669977540810667,
+      "media": 2.162995316107019,
+      "cv": 156.83516870436588,
+      "p95_min": 3.021798424924779,
+      "p95_max": 3.5780250831976446,
+      "vazao": 1604.8669636963887,
+      "lote_medio": 2.5183664886188843,
+      "atraso_gerador_p99": 0.37980922820906915
+    },
+    "com_acento": {
+      "n": 24080,
+      "p50": 1.856861803105403,
+      "p95": 3.8477930745386857,
+      "p99": 10.230732236052487,
+      "media": 2.3291422620417186,
+      "cv": 127.8781454299665,
+      "p95_min": 3.755417007101868,
+      "p95_max": 3.929601765094048,
+      "vazao": 1604.649542359004,
+      "lote_medio": 1.8279475236134146,
+      "atraso_gerador_p99": 6.960013908396795
+    },
+    "texto_dobrado": {
+      "n": 24080,
+      "p50": 1.8011273797355898,
+      "p95": 3.606555979024506,
+      "p99": 11.811025622308712,
+      "media": 2.2749004539730664,
+      "cv": 131.81530039705,
+      "p95_min": 3.2722117007097036,
+      "p95_max": 3.9042932542201907,
+      "vazao": 1604.8347352472595,
+      "lote_medio": 1.8047536219308837,
+      "atraso_gerador_p99": 0.31634591546890073
+    }
+  },
+  "execucoes": [
+    {
+      "n": 16081,
+      "p50": 1.809721536858433,
+      "p95": 5.015592304971506,
+      "p99": 35.505582881342,
+      "media": 2.853144182986844,
+      "cv": 186.58331736003387,
+      "cenario": "pico",
+      "repeticao": 0,
+      "vazao": 1607.8343266009408,
+      "atraso_gerador_p99": 14.28260934055744,
+      "lote_medio": 1.9337182317314767
+    },
+    {
+      "n": 16055,
+      "p50": 1.756335360198591,
+      "p95": 3.531259715435906,
+      "p99": 11.154764844469577,
+      "media": 2.1713396262795865,
+      "cv": 108.21566610902727,
+      "cenario": "pico",
+      "repeticao": 1,
+      "vazao": 1605.3144195528996,
+      "atraso_gerador_p99": 0.3910904097972427,
+      "lote_medio": 1.7839909168322452
+    },
+    {
+      "n": 15988,
+      "p50": 1.800617899533563,
+      "p95": 3.920939421681166,
+      "p99": 15.551802233293294,
+      "media": 2.388986077863231,
+      "cv": 153.94125635368653,
+      "cenario": "pico",
+      "repeticao": 2,
+      "vazao": 1598.6905010328476,
+      "atraso_gerador_p99": 0.9841521808840443,
+      "lote_medio": 1.8008867163076223
+    },
+    {
+      "n": 16138,
+      "p50": 1.7587836429413528,
+      "p95": 3.391149680336979,
+      "p99": 6.873627449930358,
+      "media": 2.002819170066617,
+      "cv": 54.81833127635854,
+      "cenario": "pico",
+      "repeticao": 3,
+      "vazao": 1613.8199207640932,
+      "atraso_gerador_p99": 0.36148573338891754,
+      "lote_medio": 1.7836052616722182
+    },
+    {
+      "n": 16152,
+      "p50": 1.826364761654986,
+      "p95": 3.728385513909412,
+      "p99": 10.759551918441709,
+      "media": 2.295987440249607,
+      "cv": 136.0423534650775,
+      "cenario": "pico",
+      "repeticao": 4,
+      "vazao": 1615.1610418192097,
+      "atraso_gerador_p99": 0.7755076502604649,
+      "lote_medio": 1.8032944096575845
+    },
+    {
+      "n": 8025,
+      "p50": 1.6736546688207454,
+      "p95": 3.021798424924779,
+      "p99": 5.131551639974553,
+      "media": 1.836301289375248,
+      "cv": 39.76744553711617,
+      "cenario": "uma_replica",
+      "repeticao": 0,
+      "vazao": 1604.2871619515847,
+      "atraso_gerador_p99": 0.37810859749242814,
+      "lote_medio": 2.472063260846946
+    },
+    {
+      "n": 8025,
+      "p50": 1.9149123342003804,
+      "p95": 3.8682987323227276,
+      "p99": 7.372445455939675,
+      "media": 2.182861383643359,
+      "cv": 53.06516569382879,
+      "cenario": "com_acento",
+      "repeticao": 0,
+      "vazao": 1604.128275629348,
+      "atraso_gerador_p99": 0.35400949436734674,
+      "lote_medio": 1.8136510248673394
+    },
+    {
+      "n": 8025,
+      "p50": 1.7636995640941677,
+      "p95": 3.2722117007097036,
+      "p99": 5.699213668162892,
+      "media": 1.9729993049160892,
+      "cv": 44.333284152157376,
+      "cenario": "texto_dobrado",
+      "repeticao": 0,
+      "vazao": 1604.4214927796725,
+      "atraso_gerador_p99": 0.297351653171063,
+      "lote_medio": 1.7589220684632192
+    },
+    {
+      "n": 7948,
+      "p50": 1.6333567266428872,
+      "p95": 3.267020370509499,
+      "p99": 37.81632082643565,
+      "media": 2.4519999670246735,
+      "cv": 206.41169740989628,
+      "cenario": "uma_replica",
+      "repeticao": 1,
+      "vazao": 1589.1047898169102,
+      "atraso_gerador_p99": 0.35103299043612374,
+      "lote_medio": 2.462978544383677
+    },
+    {
+      "n": 7948,
+      "p50": 1.8479658852470493,
+      "p95": 3.755417007101868,
+      "p99": 16.75530114728181,
+      "media": 2.383510835486072,
+      "cv": 142.80140240127656,
+      "cenario": "com_acento",
+      "repeticao": 1,
+      "vazao": 1589.2666049230188,
+      "atraso_gerador_p99": 5.222372006237409,
+      "lote_medio": 1.7789230122002524
+    },
+    {
+      "n": 7948,
+      "p50": 1.8133441559484709,
+      "p95": 3.9042932542201907,
+      "p99": 17.95539510222851,
+      "media": 2.4376945510147965,
+      "cv": 153.0885087483368,
+      "cenario": "texto_dobrado",
+      "repeticao": 1,
+      "vazao": 1589.09284673868,
+      "atraso_gerador_p99": 0.31634591546890073,
+      "lote_medio": 1.807109802271771
+    },
+    {
+      "n": 8107,
+      "p50": 1.6689704442569564,
+      "p95": 3.5780250831976446,
+      "p99": 18.16127257324521,
+      "media": 2.2030484305795657,
+      "cv": 131.1751698785207,
+      "cenario": "uma_replica",
+      "repeticao": 2,
+      "vazao": 1621.2089393206709,
+      "atraso_gerador_p99": 0.37980922820906915,
+      "lote_medio": 2.6200576606260295
+    },
+    {
+      "n": 8107,
+      "p50": 1.8101151063092402,
+      "p95": 3.929601765094048,
+      "p99": 17.429941247175897,
+      "media": 2.4206412909563744,
+      "cv": 152.5252557596354,
+      "cenario": "com_acento",
+      "repeticao": 2,
+      "vazao": 1620.5537465246448,
+      "atraso_gerador_p99": 6.960013908396795,
+      "lote_medio": 1.8912685337726525
+    },
+    {
+      "n": 8107,
+      "p50": 1.831430481956886,
+      "p95": 3.7286738310513097,
+      "p99": 20.3831971333305,
+      "media": 2.414146690299028,
+      "cv": 144.45906110141686,
+      "cenario": "texto_dobrado",
+      "repeticao": 2,
+      "vazao": 1620.9898662234266,
+      "atraso_gerador_p99": 0.3098358640545483,
+      "lote_medio": 1.8482289950576607
+    }
+  ],
+  "qualidade": {
+    "f1_ref": 0.9133268891501687,
+    "respostas_diferentes": 18,
+    "respostas_por_chamado": 22.07875,
+    "lotes": {
+      "1": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.05 p.p. (orçamento: 1.00).",
+        "queda_pp": -0.04917692820882724,
+        "ic_inf_pp": -0.15083565681242778,
+        "ic_sup_pp": 0.051274775389658356,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 1,
+          "so_novo_acerta": 3,
+          "p_valor": 0.625
+        },
+        "alteradas": 5
+      },
+      "2": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.21 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.07724704529590287,
+        "ic_inf_pp": -0.07267840633515932,
+        "ic_sup_pp": 0.21242846785719982,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 6,
+          "so_novo_acerta": 3,
+          "p_valor": 0.5078125
+        },
+        "alteradas": 11
+      },
+      "3": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.0760388435135928,
+        "ic_inf_pp": -0.04857279494430987,
+        "ic_sup_pp": 0.20350500155963236,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 5,
+          "so_novo_acerta": 2,
+          "p_valor": 0.453125
+        },
+        "alteradas": 9
+      },
+      "4": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.20 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.050673502252485125,
+        "ic_inf_pp": -0.10033477503326255,
+        "ic_sup_pp": 0.2031638525628206,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 6,
+          "so_novo_acerta": 4,
+          "p_valor": 0.75390625
+        },
+        "alteradas": 11
+      },
+      "5": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.17 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.025357164567219037,
+        "ic_inf_pp": -0.12430932564155228,
+        "ic_sup_pp": 0.17397323918779486,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 5,
+          "so_novo_acerta": 4,
+          "p_valor": 1.0
+        },
+        "alteradas": 10
+      },
+      "6": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.25 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.1007421725150559,
+        "ic_inf_pp": -0.027913633273336232,
+        "ic_sup_pp": 0.24806959073762064,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 6,
+          "so_novo_acerta": 2,
+          "p_valor": 0.2890625
+        },
+        "alteradas": 8
+      },
+      "7": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.22 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.07536302101168735,
+        "ic_inf_pp": -0.07514076000562725,
+        "ic_sup_pp": 0.2247220584975651,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 6,
+          "so_novo_acerta": 3,
+          "p_valor": 0.5078125
+        },
+        "alteradas": 9
+      },
+      "8": {
+        "conclusao": "DENTRO",
+        "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.18 p.p. (orçamento: 1.00).",
+        "queda_pp": 0.026134782494346975,
+        "ic_inf_pp": -0.12464294480075742,
+        "ic_sup_pp": 0.1752436128387172,
+        "confianca": 0.95,
+        "mcnemar": {
+          "so_ref_acerta": 5,
+          "so_novo_acerta": 4,
+          "p_valor": 1.0
+        },
+        "alteradas": 9
+      }
+    },
+    "servico": {
+      "conclusao": "DENTRO",
+      "frase": "DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.13 p.p. (orçamento: 1.00).",
+      "queda_pp": 0.026933495701952914,
+      "ic_inf_pp": -0.07523221060196122,
+      "ic_sup_pp": 0.13057542796178237,
+      "confianca": 0.95,
+      "mcnemar": {
+        "so_ref_acerta": 3,
+        "so_novo_acerta": 2,
+        "p_valor": 1.0
+      },
+      "alteradas": 6,
+      "f1": 0.9130575541931492
+    },
+    "pior_caso_pp": 0.24806959073762064
+  },
+  "custo": 140.16,
+  "repeticoes": 5,
+  "duracao_s": 10.0,
+  "aquecimento_s": 1.0
+}

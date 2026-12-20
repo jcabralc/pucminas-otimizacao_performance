@@ -1,0 +1,12 @@
+{
+ "cpu": "Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz",
+ "vcpu": 2,
+ "memoria_gb": 3.7,
+ "so": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+ "python": "3.14.4",
+ "torch": "2.15.0+cpu",
+ "threads": 2,
+ "data": "2026-12-20",
+ "outros_processos": "navegador fechado; uso dos outros programas em carga_do_windows.csv",
+ "vazao_req_s": 5534.0
+}

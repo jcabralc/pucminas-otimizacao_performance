@@ -1,0 +1,16 @@
+pico           p95 3.77  IC [3.5 4.3]  repetições [5.02 3.53 3.92 3.39 3.73]
+uma_replica    p95 3.24  IC [3.02 3.58]  repetições [3.02 3.27 3.58]
+com_acento     p95 3.85  IC [3.76 3.93]  repetições [3.87 3.76 3.93]
+texto_dobrado  p95 3.61  IC [3.27 3.91]  repetições [3.27 3.9  3.73]
+configuração final: queda de F1 +0.03 p.p. · IC 95% [-0.08, +0.13] · McNemar p=1.000 (3 só a referência acerta, 2 só a variante)
+  -> DENTRO do orçamento: com 95% de confiança, a queda de F1 é de no máximo 0.13 p.p. (orçamento: 1.00).
+[OK] n >= 100 em todas
+[OK] CV < 30% em baseline
+[OK] CV < 30% em pre_rapido
+[FALTA] CV < 30% em m2
+[OK] CV < 30% em m3
+[OK] CV < 30% em final
+[OK] ficha completa
+[OK] qualidade dentro do orçamento
+P1: 24.8% dos chamados, alerta fora de ±4.1 p.p. em janelas de 1.000
+[gravado] resultados/conferencia.json

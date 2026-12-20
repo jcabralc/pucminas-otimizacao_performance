@@ -1,0 +1,329 @@
+{
+  "execucoes": [
+    {
+      "p95_ms": 2.1735238366431973,
+      "throughput_req_s": 5012.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.7204282874208725,
+      "throughput_req_s": 5648.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.6681385988467814,
+      "throughput_req_s": 5534.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.2563104560276765,
+      "throughput_req_s": 5512.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 3.070203894844783,
+      "throughput_req_s": 5198.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.632127670449335,
+      "throughput_req_s": 5280.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.2864182446141967,
+      "throughput_req_s": 4530.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 3.2460141470608046,
+      "throughput_req_s": 5326.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.7374153738833216,
+      "throughput_req_s": 5312.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.199970711632204,
+      "throughput_req_s": 5101.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.604598883226572,
+      "throughput_req_s": 5408.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.9661028522980337,
+      "throughput_req_s": 5393.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.2466940632114074,
+      "throughput_req_s": 4840.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.818220835035847,
+      "throughput_req_s": 5424.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.7070037167732157,
+      "throughput_req_s": 5328.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.134130115609878,
+      "throughput_req_s": 5016.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 3.0004837720298374,
+      "throughput_req_s": 5519.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 3.0149064559054746,
+      "throughput_req_s": 5696.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.1545763612266455,
+      "throughput_req_s": 4584.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    },
+    {
+      "p95_ms": 2.919360018154293,
+      "throughput_req_s": 5528.0,
+      "artefato_mb": 8.610763,
+      "queda_f1_pp": 0.24806959073762064
+    }
+  ],
+  "cv": {
+    "p95_ms": 13.150095649113503,
+    "throughput_req_s": 6.032271778186224
+  },
+  "tolerancia_pct": 32.87523912278375,
+  "alarmes_falsos": {
+    "5.0": 8,
+    "10.0": 4,
+    "32.9": 0
+  },
+  "referencia": {
+    "p95_ms": 2.762612275904531,
+    "throughput_req_s": 5400.5
+  },
+  "testes": {
+    "final": {
+      "aprovado": true,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 2.4476323249018606,
+            "throughput_req_s": 5584.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": true,
+          "falhas": []
+        }
+      ]
+    },
+    "sem_microlote": {
+      "aprovado": false,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 9.675888353876879,
+            "throughput_req_s": 1495.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=9.68 viola o contrato (4.00)",
+            "p95_ms=9.68 piorou 250% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=1495.00 piorou 72% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        },
+        {
+          "medido": {
+            "p95_ms": 6.63918627003568,
+            "throughput_req_s": 1476.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=6.64 viola o contrato (4.00)",
+            "p95_ms=6.64 piorou 140% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=1476.00 piorou 73% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        }
+      ]
+    },
+    "pre_python": {
+      "aprovado": false,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 175.3005412298876,
+            "throughput_req_s": 872.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=175.30 viola o contrato (4.00)",
+            "p95_ms=175.30 piorou 6245% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=872.00 viola o contrato (1142.86)",
+            "throughput_req_s=872.00 piorou 84% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        },
+        {
+          "medido": {
+            "p95_ms": 223.86426182515606,
+            "throughput_req_s": 872.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=223.86 viola o contrato (4.00)",
+            "p95_ms=223.86 piorou 8003% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=872.00 viola o contrato (1142.86)",
+            "throughput_req_s=872.00 piorou 84% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        }
+      ]
+    },
+    "sem_cache": {
+      "aprovado": false,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 4.974178231100268,
+            "throughput_req_s": 1776.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=4.97 viola o contrato (4.00)",
+            "p95_ms=4.97 piorou 80% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=1776.00 piorou 67% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        },
+        {
+          "medido": {
+            "p95_ms": 5.226181086482029,
+            "throughput_req_s": 1760.0,
+            "artefato_mb": 8.610763,
+            "queda_f1_pp": 0.24806959073762064
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=5.23 viola o contrato (4.00)",
+            "p95_ms=5.23 piorou 89% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=1760.00 piorou 67% frente à referência 5400.50 (tolerância 33%)"
+          ]
+        }
+      ]
+    },
+    "aluno512": {
+      "aprovado": false,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 2.435584462023144,
+            "throughput_req_s": 3872.0,
+            "artefato_mb": 10.505627,
+            "queda_f1_pp": 2.6615714026639794
+          },
+          "aprovado": false,
+          "falhas": [
+            "queda_f1_pp=2.66 viola o contrato (1.00)"
+          ]
+        },
+        {
+          "medido": {
+            "p95_ms": 2.6352723281434027,
+            "throughput_req_s": 3952.0,
+            "artefato_mb": 10.505627,
+            "queda_f1_pp": 2.6615714026639794
+          },
+          "aprovado": false,
+          "falhas": [
+            "queda_f1_pp=2.66 viola o contrato (1.00)"
+          ]
+        }
+      ]
+    },
+    "fp32": {
+      "aprovado": false,
+      "tentativas": [
+        {
+          "medido": {
+            "p95_ms": 446.79137242746947,
+            "throughput_req_s": 696.0,
+            "artefato_mb": 94.448547,
+            "queda_f1_pp": 0.0
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=446.79 viola o contrato (4.00)",
+            "p95_ms=446.79 piorou 16073% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=696.00 viola o contrato (1142.86)",
+            "throughput_req_s=696.00 piorou 87% frente à referência 5400.50 (tolerância 33%)",
+            "artefato_mb=94.45 viola o contrato (30.00)"
+          ]
+        },
+        {
+          "medido": {
+            "p95_ms": 417.20872271733924,
+            "throughput_req_s": 675.0,
+            "artefato_mb": 94.448547,
+            "queda_f1_pp": 0.0
+          },
+          "aprovado": false,
+          "falhas": [
+            "p95_ms=417.21 viola o contrato (4.00)",
+            "p95_ms=417.21 piorou 15002% frente à referência 2.76 (tolerância 33%)",
+            "throughput_req_s=675.00 viola o contrato (1142.86)",
+            "throughput_req_s=675.00 piorou 88% frente à referência 5400.50 (tolerância 33%)",
+            "artefato_mb=94.45 viola o contrato (30.00)"
+          ]
+        }
+      ]
+    }
+  },
+  "contrato": {
+    "p95_ms": 4.0,
+    "throughput_req_s": 1142.857142857143,
+    "artefato_mb": 30.0,
+    "queda_max_f1_pp": 1.0,
+    "custo_mensal_usd": 150.0
+  }
+}
